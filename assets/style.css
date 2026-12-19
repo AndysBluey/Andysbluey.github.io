@@ -10,4 +10,4 @@ h1{margin:0;color:#4ea1ff}h2{font-size:1.1rem;border-bottom:1px solid #30363d;pa
 .gallery-btn{display:inline-block;padding:14px 28px;border-radius:12px;background:#3b82f6;color:#fff;font-weight:600;font-size:1.05rem;text-decoration:none;box-shadow:0 4px 14px rgba(59,130,246,.35)}
 .gallery-btn:hover,.gallery-btn:active{background:#2563eb}
 
-.hrow{display:flex;justify-content:space-between;align-items:center;flex-wrap:nowrap}.gicon{font-size:2em;line-height:1;text-decoration:none}
+.hrow{display:flex;justify-content:space-between;align-items:center;flex-wrap:nowrap}.gicon{display:inline-flex;align-items:center;font-size:2em;line-height:1;text-decoration:none;transition:transform .15s,filter .15s}.gicon:hover{transform:scale(1.08);filter:brightness(1.15)}
