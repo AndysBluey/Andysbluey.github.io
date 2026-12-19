@@ -1,5 +1,5 @@
 {
- "updated_uk": "19 Dec 2026, 15:40 UK time",
+ "updated_uk": "19 Dec 2026, 15:55 UK time",
  "cards": {
   "odometer_mi": 89182,
   "odometer_date": "2026-12-18",
@@ -520,5 +520,93 @@
    "rl": 42.8,
    "rr": 42.8
   }
- ]
+ ],
+ "costs": {
+  "total_gbp": 619.31,
+  "home_gbp": 260.22,
+  "sc_gbp": 359.09,
+  "home_p_per_kwh": 12.1,
+  "sc_p_per_kwh": 35.5,
+  "home_p_per_mi_all": 2.7,
+  "blended_p_per_mi_all": 6.4,
+  "home_p_per_mi_30d": 3.3,
+  "blended_p_per_mi_30d": 3.3,
+  "cumulative": [
+   51.98,
+   88.88,
+   127.39,
+   471.12,
+   500.03,
+   538.55,
+   605.07,
+   619.31
+  ]
+ },
+ "comparison": {
+  "car": "2015 Ford Kuga Titanium X 1.5 EcoBoost petrol 4x4 auto",
+  "mpg": 24,
+  "price_p_per_litre": 149.39,
+  "price_date": "2026-12-14",
+  "price_source": "RAC Fuel Watch UK average unleaded",
+  "price_url": "https://media.rac.co.uk/unleaded-petrol-dips-below-150p-per-litre-for-first-time-in-nine-months",
+  "old_p_per_mi": 28.3,
+  "old_all_gbp": 2754,
+  "bluey_all_gbp": 619,
+  "saved_all_gbp": 2135,
+  "old_30d_gbp": 235,
+  "bluey_30d_gbp": 27,
+  "saved_30d_gbp": 208,
+  "litres_avoided": 1843,
+  "co2_kg_avoided": 4258,
+  "monthly": [
+   {
+    "month": "2026-05",
+    "miles": 879.1,
+    "bluey_gbp": 51.98,
+    "old_gbp": 248.77
+   },
+   {
+    "month": "2026-06",
+    "miles": 816.2,
+    "bluey_gbp": 36.9,
+    "old_gbp": 230.96
+   },
+   {
+    "month": "2026-07",
+    "miles": 905.1,
+    "bluey_gbp": 38.51,
+    "old_gbp": 256.11
+   },
+   {
+    "month": "2026-08",
+    "miles": 3619.6,
+    "bluey_gbp": 343.73,
+    "old_gbp": 1024.26
+   },
+   {
+    "month": "2026-09",
+    "miles": 813.6,
+    "bluey_gbp": 28.91,
+    "old_gbp": 230.23
+   },
+   {
+    "month": "2026-10",
+    "miles": 962.6,
+    "bluey_gbp": 38.52,
+    "old_gbp": 272.39
+   },
+   {
+    "month": "2026-11",
+    "miles": 1298.7,
+    "bluey_gbp": 66.52,
+    "old_gbp": 367.5
+   },
+   {
+    "month": "2026-12",
+    "miles": 428.9,
+    "bluey_gbp": 14.24,
+    "old_gbp": 121.38
+   }
+  ]
+ }
 }
