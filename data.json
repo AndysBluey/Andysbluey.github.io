@@ -1,5 +1,5 @@
 {
- "updated_uk": "19 Dec 2026, 15:55 UK time",
+ "updated_uk": "19 Dec 2026, 15:57 UK time",
  "cards": {
   "odometer_mi": 89182,
   "odometer_date": "2026-12-18",
@@ -608,5 +608,196 @@
     "old_gbp": 121.38
    }
   ]
- }
+ },
+ "supercharger_sites": [
+  {
+   "name": "Greenhithe Supercharger",
+   "lat": 51.438,
+   "lon": 0.269,
+   "visits": 1,
+   "kwh": 11.6
+  },
+  {
+   "name": "Sevenoaks (Dunton Green) Supercharger",
+   "lat": 51.303,
+   "lon": 0.161,
+   "visits": 2,
+   "kwh": 34.1
+  },
+  {
+   "name": "Folkestone (Eurotunnel) Supercharger",
+   "lat": 51.096,
+   "lon": 1.121,
+   "visits": 1,
+   "kwh": 4.5
+  },
+  {
+   "name": "Roye Supercharger",
+   "lat": 49.71,
+   "lon": 2.773,
+   "visits": 1,
+   "kwh": 25.6
+  },
+  {
+   "name": "Thiais Supercharger",
+   "lat": 48.755,
+   "lon": 2.373,
+   "visits": 1,
+   "kwh": 33.8
+  },
+  {
+   "name": "Blois Supercharger",
+   "lat": 47.612,
+   "lon": 1.339,
+   "visits": 1,
+   "kwh": 22.5
+  },
+  {
+   "name": "Croutelle Supercharger",
+   "lat": 46.548,
+   "lon": 0.296,
+   "visits": 1,
+   "kwh": 26.0
+  },
+  {
+   "name": "Ruffec Supercharger",
+   "lat": 46.035,
+   "lon": 0.18,
+   "visits": 1,
+   "kwh": 12.3
+  },
+  {
+   "name": "Saint-Andr\u00e9-de-Cubzac Supercharger",
+   "lat": 45.012,
+   "lon": -0.425,
+   "visits": 1,
+   "kwh": 39.2
+  },
+  {
+   "name": "Bayonne Supercharger",
+   "lat": 43.494,
+   "lon": -1.452,
+   "visits": 1,
+   "kwh": 36.3
+  },
+  {
+   "name": "Erriberabeitia (Vitoria) Supercharger",
+   "lat": 42.701,
+   "lon": -2.919,
+   "visits": 1,
+   "kwh": 35.0
+  },
+  {
+   "name": "Tordesillas Supercharger",
+   "lat": 41.516,
+   "lon": -4.943,
+   "visits": 2,
+   "kwh": 53.1
+  },
+  {
+   "name": "B\u00e9jar Supercharger",
+   "lat": 40.394,
+   "lon": -5.792,
+   "visits": 2,
+   "kwh": 74.3
+  },
+  {
+   "name": "M\u00e9rida Supercharger",
+   "lat": 38.922,
+   "lon": -6.375,
+   "visits": 2,
+   "kwh": 76.3
+  },
+  {
+   "name": "Benacaz\u00f3n (Seville) Supercharger",
+   "lat": 37.362,
+   "lon": -6.201,
+   "visits": 3,
+   "kwh": 69.7
+  },
+  {
+   "name": "Alcantarilha Supercharger",
+   "lat": 37.151,
+   "lon": -8.365,
+   "visits": 3,
+   "kwh": 100.3
+  },
+  {
+   "name": "Almancil Supercharger",
+   "lat": 37.098,
+   "lon": -7.998,
+   "visits": 2,
+   "kwh": 41.4
+  },
+  {
+   "name": "Villaquir\u00e1n (Burgos) Supercharger",
+   "lat": 42.221,
+   "lon": -3.999,
+   "visits": 1,
+   "kwh": 38.4
+  },
+  {
+   "name": "Zestoa Supercharger",
+   "lat": 43.27,
+   "lon": -2.271,
+   "visits": 1,
+   "kwh": 28.9
+  },
+  {
+   "name": "Castets Supercharger",
+   "lat": 43.871,
+   "lon": -1.137,
+   "visits": 1,
+   "kwh": 27.1
+  },
+  {
+   "name": "B\u00e8gles Supercharger",
+   "lat": 44.794,
+   "lon": -0.533,
+   "visits": 1,
+   "kwh": 26.6
+  },
+  {
+   "name": "Vouill\u00e9 Supercharger",
+   "lat": 46.298,
+   "lon": -0.375,
+   "visits": 1,
+   "kwh": 23.0
+  },
+  {
+   "name": "Ch\u00e2tellerault Supercharger",
+   "lat": 46.836,
+   "lon": 0.542,
+   "visits": 1,
+   "kwh": 34.6
+  },
+  {
+   "name": "Saint-Saturnin Supercharger",
+   "lat": 48.053,
+   "lon": 0.167,
+   "visits": 1,
+   "kwh": 30.3
+  },
+  {
+   "name": "Saint-\u00c9tienne-du-Rouvray Supercharger",
+   "lat": 49.389,
+   "lon": 1.06,
+   "visits": 1,
+   "kwh": 41.8
+  },
+  {
+   "name": "Saint-Martin-Boulogne Supercharger",
+   "lat": 50.733,
+   "lon": 1.672,
+   "visits": 1,
+   "kwh": 38.4
+  },
+  {
+   "name": "South Mimms Supercharger",
+   "lat": 51.687,
+   "lon": -0.223,
+   "visits": 1,
+   "kwh": 27.9
+  }
+ ]
 }
