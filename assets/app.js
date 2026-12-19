@@ -32,7 +32,7 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
   if(s.length && window.L){
     const mp=L.map('scmap');
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(mp);
-    s.forEach(x=>L.circleMarker([x.lat,x.lon],{radius:6+Math.min(x.visits,5),color:'#d9a441',fillOpacity:.8}).addTo(mp).bindPopup('<b>'+x.name+'</b><br>'+x.visits+' visit'+(x.visits>1?'s':'')+', '+x.kwh+' kWh'));
+    s.forEach(x=>L.circleMarker([x.lat,x.lon],{radius:6+Math.min(x.visits,5),color:'#ffffff',weight:2,fillColor:'#e31937',fillOpacity:.9}).addTo(mp).bindPopup('<b>'+x.name+'</b><br>'+x.visits+' visit'+(x.visits>1?'s':'')+', '+x.kwh+' kWh'));
     mp.fitBounds(s.map(x=>[x.lat,x.lon]),{padding:[20,20]});
   }
   {const wb=d.wattly_battery,bl=d.battery.map(b=>b.date),tl=d.battery[d.battery.length-1];
