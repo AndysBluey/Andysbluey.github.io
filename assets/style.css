@@ -23,3 +23,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:14px;color:v
 @media(max-width:600px){body{padding:0 12px 20px}.brand{font-size:1.6rem}.gicon{font-size:1.6rem}.ch{padding:6px}.tyre div{font-size:.92rem;padding:8px 2px}.card b{font-size:1.15rem}.cards{grid-template-columns:repeat(2,1fr);gap:10px}}
 
 section,.card,.ch,.cards>*{min-width:0}.ch{overflow:hidden}.ch canvas{display:block;width:100%!important;max-width:100%}
+
+.cards.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.cards.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.cards{align-items:stretch}.card{height:100%}
+@media(max-width:700px){.cards.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cards.g3{grid-template-columns:repeat(2,minmax(0,1fr))}#cc.g3>.card:first-child{grid-column:span 2}}
