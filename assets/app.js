@@ -1,5 +1,5 @@
 const ukd=s=>s?new Date(s+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):'–';
-fetch('data.json').then(r=>r.json()).then(d=>{
+fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
   const c=d.cards,co=d.costs,k=d.comparison;
   const g=v=>'£'+Math.round(v).toLocaleString('en-GB');
   const card=x=>'<div class="card"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>';
