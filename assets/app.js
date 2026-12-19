@@ -35,7 +35,13 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
     s.forEach(x=>L.circleMarker([x.lat,x.lon],{radius:6+Math.min(x.visits,5),color:'#d9a441',fillOpacity:.8}).addTo(mp).bindPopup('<b>'+x.name+'</b><br>'+x.visits+' visit'+(x.visits>1?'s':'')+', '+x.kwh+' kWh'));
     mp.fitBounds(s.map(x=>[x.lat,x.lon]),{padding:[20,20]});
   }
-  new Chart(bat,{type:'line',data:{labels:d.battery.map(b=>b.date.slice(5)),datasets:[{label:'Capacity kWh',data:d.battery.map(b=>b.capacity_kwh),borderColor:'#4ea1ff',yAxisID:'y'},{label:'Max range mi',data:d.battery.map(b=>b.max_range_mi),borderColor:'#93c5fd',yAxisID:'y1'}]},options:{scales:{y1:{position:'right',grid:{display:false}}}}});
+  {const wb=d.wattly_battery,bl=d.battery.map(b=>b.date),tl=d.battery[d.battery.length-1];
+  if(wb)document.getElementById('bk').innerHTML=[[tl.capacity_kwh+' kWh','Tessie capacity'],[wb.latest.capacity_kwh.toFixed(1)+' kWh','Wattly estimate: '+Math.round(wb.latest.health_percent)+'% of an '+wb.latest.baseline_capacity_kwh.toFixed(1)+' kWh observed peak'+(wb.latest.provisional?' (provisional)':'')]].map(card).join('');
+  else document.getElementById('bk').innerHTML=card([tl.capacity_kwh+' kWh','Tessie capacity']);
+  const labs=[...new Set([...bl,...(wb?wb.history.map(x=>x.date):[])])].sort();const at=(arr,k)=>labs.map(x=>{const f=arr.find(b=>b.date===x);return f?f[k]:null});
+  const ds=[{label:'Tessie capacity kWh',data:at(d.battery,'capacity_kwh'),borderColor:'#4ea1ff',yAxisID:'y',spanGaps:true},{label:'Max range mi',data:at(d.battery,'max_range_mi'),borderColor:'#93c5fd',yAxisID:'y1',spanGaps:true}];
+  if(wb)ds.splice(1,0,{label:'Wattly estimate kWh',data:at(wb.history,'capacity_kwh'),borderColor:'#2dd4bf',backgroundColor:'#2dd4bf',pointRadius:5,yAxisID:'y',spanGaps:true});
+  new Chart(bat,{type:'line',data:{labels:labs.map(x=>x.slice(5)),datasets:ds},options:{scales:{y1:{position:'right',grid:{display:false}}}}});}
   sw.innerHTML='<tr><th>Version</th><th>Installed</th></tr>'+d.software_history.slice().reverse().map(x=>'<tr><td>'+x.version+'</td><td>'+(x.installed?ukd(x.installed):(x.note||'–'))+'</td></tr>').join('');
   const t=d.tyres[d.tyres.length-1];
   ty.innerHTML=t?'<p class="muted">Reading from '+ukd(t.date)+'</p><div class="tyre"><div>FL '+t.fl+'</div><div>FR '+t.fr+'</div><div>RL '+t.rl+'</div><div>RR '+t.rr+'</div></div>'+(d.tyres.length>1?'<table><tr><th>Date</th><th>FL</th><th>FR</th><th>RL</th><th>RR</th></tr>'+d.tyres.slice().reverse().map(x=>'<tr><td>'+ukd(x.date)+'</td><td>'+x.fl+'</td><td>'+x.fr+'</td><td>'+x.rl+'</td><td>'+x.rr+'</td></tr>').join('')+'</table>':''):'No reading yet';

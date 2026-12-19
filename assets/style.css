@@ -27,3 +27,5 @@ section,.card,.ch,.cards>*{min-width:0}.ch{overflow:hidden}.ch canvas{display:bl
 .cards.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.cards.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.cards{align-items:stretch}.card{height:100%}
 @media(max-width:700px){.cards.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cards.g3{grid-template-columns:repeat(2,minmax(0,1fr))}#cc.g3>.card:first-child{grid-column:span 2}}
+
+.cards.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
