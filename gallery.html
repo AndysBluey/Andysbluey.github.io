@@ -6,4 +6,4 @@
 <script>fetch('gallery/gallery.json?'+Date.now()).then(r=>r.json()).catch(()=>[]).then(p=>{const g=document.getElementById('g');
 if(!p.length){g.outerHTML='<p class="muted">Photos coming soon.</p>';return}
 p.forEach(x=>{const f=document.createElement('figure');f.innerHTML='<img loading="lazy" src="gallery/'+x.thumb+'" alt=""><figcaption></figcaption>';f.querySelector('figcaption').textContent=(x.caption||'')+(x.date?' · '+x.date:'');
-f.onclick=()=>{lbi.src='gallery/'+x.file;lbc.textContent=x.caption||'';lb.style.display='flex'};g.appendChild(f)})});<\/script></body></html>
+f.onclick=()=>{lbi.src='gallery/'+x.file;lbc.textContent=x.caption||'';lb.style.display='flex'};g.appendChild(f)})});</script></body></html>

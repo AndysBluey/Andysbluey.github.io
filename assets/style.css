@@ -5,4 +5,6 @@ h1{margin:0;color:#4ea1ff}h2{font-size:1.1rem;border-bottom:1px solid #30363d;pa
 .ch{position:relative;height:260px;margin-bottom:12px}table{width:100%;border-collapse:collapse}td,th{padding:6px;border-bottom:1px solid #30363d;text-align:left}
 .tyre{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:520px}.tyre div{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:10px;text-align:center;font-size:1.2rem}
 .big{font-size:1.6rem;color:#3fb950;font-weight:700;margin:8px 0}a{color:#4ea1ff}
-@media(max-width:600px){.tyre div{font-size:.95rem;padding:8px 2px}.card b{font-size:1.2rem}}
+@media(max-width:600px){.tyre div{font-size:.95rem;padding:8px 2px}.card b{font-size:1.2rem}}.gallery-btn-wrap{text-align:center;margin:28px 0 12px}
+.gallery-btn{display:inline-block;padding:14px 28px;border-radius:12px;background:#3b82f6;color:#fff;font-weight:600;font-size:1.05rem;text-decoration:none;box-shadow:0 4px 14px rgba(59,130,246,.35)}
+.gallery-btn:hover,.gallery-btn:active{background:#2563eb}
