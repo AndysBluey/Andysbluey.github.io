@@ -1,0 +1,524 @@
+{
+ "updated_uk": "19 Dec 2026, 15:40 UK time",
+ "cards": {
+  "odometer_mi": 89182,
+  "odometer_date": "2026-12-18",
+  "tracking_since": "2026-05-04",
+  "miles_logged": 9731.9,
+  "eff_30d_wh_mi": 294,
+  "miles_30d": 829.8,
+  "home_p_per_mi": 3.3,
+  "capacity_kwh": 66.4,
+  "software": "2026.44.25"
+ },
+ "weekly": [
+  {
+   "week": "2026-05-04",
+   "miles": 215.0,
+   "wh_per_mi": 270
+  },
+  {
+   "week": "2026-05-11",
+   "miles": 186.0,
+   "wh_per_mi": 296
+  },
+  {
+   "week": "2026-05-18",
+   "miles": 188.9,
+   "wh_per_mi": 314
+  },
+  {
+   "week": "2026-05-25",
+   "miles": 289.1,
+   "wh_per_mi": 259
+  },
+  {
+   "week": "2026-06-01",
+   "miles": 178.0,
+   "wh_per_mi": 273
+  },
+  {
+   "week": "2026-06-08",
+   "miles": 217.9,
+   "wh_per_mi": 266
+  },
+  {
+   "week": "2026-06-15",
+   "miles": 234.1,
+   "wh_per_mi": 258
+  },
+  {
+   "week": "2026-06-22",
+   "miles": 161.8,
+   "wh_per_mi": 338
+  },
+  {
+   "week": "2026-06-29",
+   "miles": 123.4,
+   "wh_per_mi": 261
+  },
+  {
+   "week": "2026-07-06",
+   "miles": 176.7,
+   "wh_per_mi": 306
+  },
+  {
+   "week": "2026-07-13",
+   "miles": 238.0,
+   "wh_per_mi": 284
+  },
+  {
+   "week": "2026-07-20",
+   "miles": 156.3,
+   "wh_per_mi": 253
+  },
+  {
+   "week": "2026-07-27",
+   "miles": 292.8,
+   "wh_per_mi": 263
+  },
+  {
+   "week": "2026-08-03",
+   "miles": 1634.7,
+   "wh_per_mi": 284
+  },
+  {
+   "week": "2026-08-10",
+   "miles": 126.5,
+   "wh_per_mi": 351
+  },
+  {
+   "week": "2026-08-17",
+   "miles": 1653.6,
+   "wh_per_mi": 283
+  },
+  {
+   "week": "2026-08-24",
+   "miles": 126.2,
+   "wh_per_mi": 250
+  },
+  {
+   "week": "2026-08-31",
+   "miles": 140.3,
+   "wh_per_mi": 255
+  },
+  {
+   "week": "2026-09-07",
+   "miles": 273.2,
+   "wh_per_mi": 235
+  },
+  {
+   "week": "2026-09-14",
+   "miles": 183.8,
+   "wh_per_mi": 246
+  },
+  {
+   "week": "2026-09-21",
+   "miles": 186.3,
+   "wh_per_mi": 255
+  },
+  {
+   "week": "2026-09-28",
+   "miles": 151.1,
+   "wh_per_mi": 259
+  },
+  {
+   "week": "2026-10-05",
+   "miles": 302.3,
+   "wh_per_mi": 249
+  },
+  {
+   "week": "2026-10-12",
+   "miles": 256.6,
+   "wh_per_mi": 283
+  },
+  {
+   "week": "2026-10-19",
+   "miles": 201.6,
+   "wh_per_mi": 254
+  },
+  {
+   "week": "2026-10-26",
+   "miles": 123.4,
+   "wh_per_mi": 275
+  },
+  {
+   "week": "2026-11-02",
+   "miles": 291.9,
+   "wh_per_mi": 277
+  },
+  {
+   "week": "2026-11-09",
+   "miles": 493.8,
+   "wh_per_mi": 300
+  },
+  {
+   "week": "2026-11-16",
+   "miles": 348.6,
+   "wh_per_mi": 275
+  },
+  {
+   "week": "2026-11-23",
+   "miles": 127.8,
+   "wh_per_mi": 320
+  },
+  {
+   "week": "2026-11-30",
+   "miles": 133.2,
+   "wh_per_mi": 304
+  },
+  {
+   "week": "2026-12-07",
+   "miles": 143.7,
+   "wh_per_mi": 313
+  },
+  {
+   "week": "2026-12-14",
+   "miles": 167.3,
+   "wh_per_mi": 288
+  }
+ ],
+ "monthly_charging": [
+  {
+   "month": "2026-05",
+   "home_kwh": 268.44,
+   "home_gbp": 37.63,
+   "sc_kwh": 26.89,
+   "sc_gbp": 14.35
+  },
+  {
+   "month": "2026-06",
+   "home_kwh": 304.88,
+   "home_gbp": 36.9,
+   "sc_kwh": 0,
+   "sc_gbp": 0
+  },
+  {
+   "month": "2026-07",
+   "home_kwh": 310.3,
+   "home_gbp": 38.51,
+   "sc_kwh": 0,
+   "sc_gbp": 0
+  },
+  {
+   "month": "2026-08",
+   "home_kwh": 179.64,
+   "home_gbp": 24.12,
+   "sc_kwh": 939.35,
+   "sc_gbp": 319.61
+  },
+  {
+   "month": "2026-09",
+   "home_kwh": 250.56,
+   "home_gbp": 28.91,
+   "sc_kwh": 0,
+   "sc_gbp": 0
+  },
+  {
+   "month": "2026-10",
+   "home_kwh": 266.36,
+   "home_gbp": 28.5,
+   "sc_kwh": 18.75,
+   "sc_gbp": 10.02
+  },
+  {
+   "month": "2026-11",
+   "home_kwh": 420.18,
+   "home_gbp": 51.41,
+   "sc_kwh": 27.91,
+   "sc_gbp": 15.11
+  },
+  {
+   "month": "2026-12",
+   "home_kwh": 156.23,
+   "home_gbp": 14.24,
+   "sc_kwh": 0,
+   "sc_gbp": 0
+  }
+ ],
+ "battery": [
+  {
+   "date": "2026-10-19",
+   "capacity_kwh": 66.29,
+   "max_range_mi": 301.32
+  },
+  {
+   "date": "2026-10-26",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.82
+  },
+  {
+   "date": "2026-11-01",
+   "capacity_kwh": 66.5,
+   "max_range_mi": 301.93
+  },
+  {
+   "date": "2026-11-02",
+   "capacity_kwh": 66.5,
+   "max_range_mi": 301.93
+  },
+  {
+   "date": "2026-11-03",
+   "capacity_kwh": 66.48,
+   "max_range_mi": 301.7
+  },
+  {
+   "date": "2026-11-04",
+   "capacity_kwh": 66.48,
+   "max_range_mi": 301.7
+  },
+  {
+   "date": "2026-11-05",
+   "capacity_kwh": 66.46,
+   "max_range_mi": 301.82
+  },
+  {
+   "date": "2026-11-06",
+   "capacity_kwh": 66.46,
+   "max_range_mi": 301.7
+  },
+  {
+   "date": "2026-11-07",
+   "capacity_kwh": 66.44,
+   "max_range_mi": 301.59
+  },
+  {
+   "date": "2026-11-08",
+   "capacity_kwh": 66.44,
+   "max_range_mi": 301.62
+  },
+  {
+   "date": "2026-11-09",
+   "capacity_kwh": 66.3,
+   "max_range_mi": 300.91
+  },
+  {
+   "date": "2026-11-10",
+   "capacity_kwh": 66.3,
+   "max_range_mi": 300.91
+  },
+  {
+   "date": "2026-11-11",
+   "capacity_kwh": 66.36,
+   "max_range_mi": 303.52
+  },
+  {
+   "date": "2026-11-12",
+   "capacity_kwh": 66.4,
+   "max_range_mi": 302.58
+  },
+  {
+   "date": "2026-11-13",
+   "capacity_kwh": 66.3,
+   "max_range_mi": 301.03
+  },
+  {
+   "date": "2026-11-14",
+   "capacity_kwh": 66.44,
+   "max_range_mi": 302.38
+  },
+  {
+   "date": "2026-11-15",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-11-16",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-11-17",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.59
+  },
+  {
+   "date": "2026-11-18",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.36
+  },
+  {
+   "date": "2026-11-19",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-11-20",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-11-21",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.59
+  },
+  {
+   "date": "2026-11-22",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.65
+  },
+  {
+   "date": "2026-11-23",
+   "capacity_kwh": 66.4,
+   "max_range_mi": 301.36
+  },
+  {
+   "date": "2026-11-24",
+   "capacity_kwh": 66.4,
+   "max_range_mi": 301.36
+  },
+  {
+   "date": "2026-11-25",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.59
+  },
+  {
+   "date": "2026-11-26",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.59
+  },
+  {
+   "date": "2026-11-27",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.41
+  },
+  {
+   "date": "2026-11-28",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.41
+  },
+  {
+   "date": "2026-11-29",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.41
+  },
+  {
+   "date": "2026-11-30",
+   "capacity_kwh": 66.42,
+   "max_range_mi": 301.41
+  },
+  {
+   "date": "2026-12-01",
+   "capacity_kwh": 66.4,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-12-02",
+   "capacity_kwh": 66.38,
+   "max_range_mi": 301.36
+  },
+  {
+   "date": "2026-12-03",
+   "capacity_kwh": 66.38,
+   "max_range_mi": 301.36
+  },
+  {
+   "date": "2026-12-04",
+   "capacity_kwh": 66.38,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-12-05",
+   "capacity_kwh": 66.38,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-12-06",
+   "capacity_kwh": 66.4,
+   "max_range_mi": 301.36
+  },
+  {
+   "date": "2026-12-07",
+   "capacity_kwh": 66.4,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-12-08",
+   "capacity_kwh": 66.4,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-12-09",
+   "capacity_kwh": 66.4,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-12-10",
+   "capacity_kwh": 66.38,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-12-11",
+   "capacity_kwh": 66.38,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-12-12",
+   "capacity_kwh": 66.38,
+   "max_range_mi": 301.36
+  },
+  {
+   "date": "2026-12-13",
+   "capacity_kwh": 66.38,
+   "max_range_mi": 301.36
+  },
+  {
+   "date": "2026-12-14",
+   "capacity_kwh": 66.4,
+   "max_range_mi": 301.36
+  },
+  {
+   "date": "2026-12-15",
+   "capacity_kwh": 66.34,
+   "max_range_mi": 301.44
+  },
+  {
+   "date": "2026-12-16",
+   "capacity_kwh": 66.4,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-12-17",
+   "capacity_kwh": 66.4,
+   "max_range_mi": 301.48
+  },
+  {
+   "date": "2026-12-18",
+   "capacity_kwh": 66.4,
+   "max_range_mi": 301.48
+  }
+ ],
+ "software_history": [
+  {
+   "version": "2026.44.1",
+   "installed": null,
+   "note": "seen 10 Dec 2026"
+  },
+  {
+   "version": "2026.44.3.2",
+   "installed": null,
+   "note": "pre-Holiday version"
+  },
+  {
+   "version": "2026.44.25",
+   "installed": "2026-12-17",
+   "note": "Holiday Update"
+  }
+ ],
+ "tyres": [
+  {
+   "date": "2026-12-05",
+   "fl": 44.2,
+   "fr": 43.9,
+   "rl": 44.2,
+   "rr": 44.2
+  },
+  {
+   "date": "2026-12-19",
+   "fl": 43.5,
+   "fr": 42.4,
+   "rl": 42.8,
+   "rr": 42.8
+  }
+ ]
+}

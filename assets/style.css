@@ -1,0 +1,6 @@
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:system-ui,-apple-system,Segoe UI,sans-serif;padding:16px;max-width:1000px;margin:auto}
+h1{margin:0;color:#4ea1ff}h2{font-size:1.1rem;border-bottom:1px solid #30363d;padding-bottom:6px}.muted{color:#8b949e;font-size:.9rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.card{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:12px}.card b{display:block;font-size:1.5rem;color:#4ea1ff}.card span{font-size:.8rem;color:#8b949e}
+.ch{position:relative;height:260px;margin-bottom:12px}table{width:100%;border-collapse:collapse}td,th{padding:6px;border-bottom:1px solid #30363d;text-align:left}
+.tyre{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:320px}.tyre div{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:10px;text-align:center;font-size:1.2rem}
