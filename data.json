@@ -1,5 +1,5 @@
 {
- "updated_uk": "19 Dec 2026, 16:32 UK time",
+ "updated_uk": "19 Dec 2026, 16:35 UK time",
  "cards": {
   "odometer_mi": 89182,
   "odometer_date": "2026-12-18",
@@ -9,7 +9,9 @@
   "miles_30d": 829.8,
   "home_p_per_mi": 3.3,
   "capacity_kwh": 66.4,
-  "software": "2026.44.25"
+  "software": "2026.44.25",
+  "max_range_mi": 301,
+  "max_range_date": "2026-12-18"
  },
  "weekly": [
   {

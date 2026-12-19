@@ -7,9 +7,11 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
   const cards=[
     [c.odometer_mi.toLocaleString('en-GB')+' mi','Odometer ('+ukd(c.odometer_date)+')'],
     [c.miles_logged.toLocaleString('en-GB')+' mi','Logged since '+ukd(c.tracking_since)],
+    [c.max_range_mi!=null?c.max_range_mi+' mi':'–','Max range at 100% (Tessie)'],
+    [c.capacity_kwh+' kWh','Battery capacity'],
     [c.eff_30d_wh_mi+' Wh/mi','Efficiency, last 30 days'],
     [c.home_p_per_mi+'p/mi','Home charging cost, last 30 days'],
-    [c.capacity_kwh+' kWh','Battery capacity'],
+    [co?g(co.total_gbp):'–','Total spent charging'],
     [c.software,'Software version']
   ];
   document.getElementById('cards').innerHTML=cards.map(card).join('');
@@ -39,7 +41,7 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
   if(wb)document.getElementById('bk').innerHTML=[[tl.capacity_kwh+' kWh','Tessie capacity'],[wb.latest.capacity_kwh.toFixed(1)+' kWh','Wattly estimate: '+Math.round(wb.latest.health_percent)+'% of an '+wb.latest.baseline_capacity_kwh.toFixed(1)+' kWh observed peak'+(wb.latest.provisional?' (provisional)':'')]].map(card).join('');
   else document.getElementById('bk').innerHTML=card([tl.capacity_kwh+' kWh','Tessie capacity']);
   const labs=[...new Set([...bl,...(wb?wb.history.map(x=>x.date):[])])].sort();const at=(arr,k)=>labs.map(x=>{const f=arr.find(b=>b.date===x);return f?f[k]:null});
-  const ds=[{label:'Tessie capacity kWh',data:at(d.battery,'capacity_kwh'),borderColor:'#4ea1ff',yAxisID:'y',spanGaps:true},{label:'Max range mi',data:at(d.battery,'max_range_mi'),borderColor:'#93c5fd',yAxisID:'y1',spanGaps:true}];
+  const ds=[{label:'Tessie capacity kWh',data:at(d.battery,'capacity_kwh'),borderColor:'#4ea1ff',yAxisID:'y',spanGaps:true},{label:'Max range (mi)',data:at(d.battery,'max_range_mi'),borderColor:'#93c5fd',yAxisID:'y1',spanGaps:true}];
   if(wb)ds.splice(1,0,{label:'Wattly estimate kWh',data:at(wb.history,'capacity_kwh'),borderColor:'#2dd4bf',backgroundColor:'#2dd4bf',pointRadius:5,yAxisID:'y',spanGaps:true});
   new Chart(bat,{type:'line',data:{labels:labs.map(x=>x.slice(5)),datasets:ds},options:{scales:{y1:{position:'right',grid:{display:false}}}}});}
   sw.innerHTML='<tr><th>Version</th><th>Installed</th></tr>'+d.software_history.slice().reverse().map(x=>'<tr><td>'+x.version+'</td><td>'+(x.installed?ukd(x.installed):(x.note||'–'))+'</td></tr>').join('');
