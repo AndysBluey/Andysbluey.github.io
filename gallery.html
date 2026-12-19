@@ -1,0 +1,9 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BLUEY – Gallery</title><link rel="stylesheet" href="assets/style.css">
+<style>.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.grid figure{margin:0;cursor:pointer}.grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}.grid figcaption{font-size:.8rem;color:#8b949e}
+#lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);align-items:center;justify-content:center;flex-direction:column;z-index:9}#lb img{max-width:96vw;max-height:85vh}#lb p{color:#e6edf3}</style></head><body>
+<header><h1>BLUEY gallery</h1><nav><a href="./">← Back to stats</a></nav></header>
+<div id="g" class="grid"></div><div id="lb" onclick="this.style.display='none'"><img id="lbi" alt=""><p id="lbc"></p></div>
+<script>fetch('gallery/gallery.json?'+Date.now()).then(r=>r.json()).catch(()=>[]).then(p=>{const g=document.getElementById('g');
+if(!p.length){g.outerHTML='<p class="muted">Photos coming soon.</p>';return}
+p.forEach(x=>{const f=document.createElement('figure');f.innerHTML='<img loading="lazy" src="gallery/'+x.thumb+'" alt=""><figcaption></figcaption>';f.querySelector('figcaption').textContent=(x.caption||'')+(x.date?' · '+x.date:'');
+f.onclick=()=>{lbi.src='gallery/'+x.file;lbc.textContent=x.caption||'';lb.style.display='flex'};g.appendChild(f)})});<\/script></body></html>
