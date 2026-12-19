@@ -1,20 +1,42 @@
 const ukd=s=>s?new Date(s+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):'–';
-fetch('data.json').then(r=>r.json()).then(d=>{const c=d.cards;document.getElementById('upd').textContent='Last updated: '+d.updated_uk;
-const cards=[[c.odometer_mi.toLocaleString('en-GB')+' mi','Odometer ('+ukd(c.odometer_date)+')'],[c.miles_logged.toLocaleString('en-GB')+' mi','Logged since '+ukd(c.tracking_since)],[c.eff_30d_wh_mi+' Wh/mi','Efficiency, last 30 days'],[c.home_p_per_mi+'p/mi','Home charging cost, last 30 days'],[c.capacity_kwh+' kWh','Battery capacity'],[c.software,'Software version']];
-document.getElementById('cards').innerHTML=cards.map(x=>'<div class="card"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('');
-Chart.defaults.color='#c9d1d9';Chart.defaults.borderColor='#30363d';Chart.defaults.maintainAspectRatio=false;
-new Chart(wk,{data:{labels:d.weekly.map(w=>w.week.slice(5)),datasets:[{type:'bar',label:'Miles',data:d.weekly.map(w=>w.miles),backgroundColor:'#4ea1ff',yAxisID:'y'},{type:'line',label:'Wh/mi',data:d.weekly.map(w=>w.wh_per_mi),borderColor:'#f0883e',yAxisID:'y1'}]},options:{scales:{y1:{position:'right',grid:{display:false}}}}});
-const m=d.monthly_charging,ml=m.map(x=>x.month);
-new Chart(chk,{type:'bar',data:{labels:ml,datasets:[{label:'Home kWh',data:m.map(x=>x.home_kwh),backgroundColor:'#3fb950'},{label:'Supercharger kWh',data:m.map(x=>x.sc_kwh),backgroundColor:'#f85149'}]},options:{scales:{x:{stacked:true},y:{stacked:true}}}});
-new Chart(chg,{type:'bar',data:{labels:ml,datasets:[{label:'Home £',data:m.map(x=>x.home_gbp),backgroundColor:'#3fb950'},{label:'Supercharger £',data:m.map(x=>x.sc_gbp),backgroundColor:'#f85149'}]},options:{scales:{x:{stacked:true},y:{stacked:true,ticks:{callback:v=>'£'+v}}}}});
-new Chart(bat,{type:'line',data:{labels:d.battery.map(b=>b.date.slice(5)),datasets:[{label:'Capacity kWh',data:d.battery.map(b=>b.capacity_kwh),borderColor:'#4ea1ff',yAxisID:'y'},{label:'Max range mi',data:d.battery.map(b=>b.max_range_mi),borderColor:'#d2a8ff',yAxisID:'y1'}]},options:{scales:{y1:{position:'right',grid:{display:false}}}}});
-sw.innerHTML='<tr><th>Version</th><th>Installed</th></tr>'+d.software_history.slice().reverse().map(s=>'<tr><td>'+s.version+'</td><td>'+(s.installed?ukd(s.installed):(s.note||'–'))+'</td></tr>').join('');
-const t=d.tyres[d.tyres.length-1];ty.innerHTML=t?'<p class="muted">Reading from '+ukd(t.date)+'</p><div class="tyre"><div>FL '+t.fl+'</div><div>FR '+t.fr+'</div><div>RL '+t.rl+'</div><div>RR '+t.rr+'</div></div>'+(d.tyres.length>1?'<table><tr><th>Date</th><th>FL</th><th>FR</th><th>RL</th><th>RR</th></tr>'+d.tyres.slice().reverse().map(x=>'<tr><td>'+ukd(x.date)+'</td><td>'+x.fl+'</td><td>'+x.fr+'</td><td>'+x.rl+'</td><td>'+x.rr+'</td></tr>').join('')+'</table>':''):'No reading yet';});fetch('data.json').then(r=>r.json()).then(d=>{const c=d.costs,k=d.comparison,g=v=>'£'+Math.round(v).toLocaleString('en-GB'),card=x=>'<div class="card"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>';
-document.getElementById('cc').innerHTML=[[g(c.total_gbp),'Total spent charging (home '+g(c.home_gbp)+', Supercharger '+g(c.sc_gbp)+')'],[c.home_p_per_kwh+'p','Average home price per kWh'],[c.sc_p_per_kwh+'p','Average Supercharger price per kWh'],[c.home_p_per_mi_all+'p / '+c.blended_p_per_mi_all+'p','Per mile since May: home only / all charging'],[c.home_p_per_mi_30d+'p / '+c.blended_p_per_mi_30d+'p','Per mile, last 30 days: home only / all charging']].map(card).join('');
-new Chart(cum,{type:'line',data:{labels:d.monthly_charging.map(m=>m.month),datasets:[{label:'Cumulative charging £',data:c.cumulative,borderColor:'#3fb950',fill:false}]},options:{scales:{y:{ticks:{callback:v=>'£'+v}}}}});
-document.getElementById('kh').textContent='Saved about '+g(k.saved_all_gbp)+' since May (estimate)';
-document.getElementById('kc').innerHTML=[[g(k.old_all_gbp)+' vs '+g(k.bluey_all_gbp),'Kuga fuel vs BLUEY charging, since May'],[g(k.old_30d_gbp)+' vs '+g(k.bluey_30d_gbp),'Last 30 days (saved '+g(k.saved_30d_gbp)+')'],[k.old_p_per_mi+'p vs '+c.blended_p_per_mi_all+'p','Cost per mile, Kuga vs BLUEY'],[k.litres_avoided.toLocaleString('en-GB')+' L','Petrol not burned (about '+(k.co2_kg_avoided/1000).toFixed(1)+' t tailpipe CO₂)']].map(card).join('');
-new Chart(kch,{type:'bar',data:{labels:k.monthly.map(m=>m.month),datasets:[{label:'BLUEY charging £',data:k.monthly.map(m=>m.bluey_gbp),backgroundColor:'#4ea1ff'},{label:'Kuga petrol £ (est.)',data:k.monthly.map(m=>m.old_gbp),backgroundColor:'#f0883e'}]},options:{scales:{y:{ticks:{callback:v=>'£'+v}}}}});
-document.getElementById('kn').innerHTML='Estimate: '+k.car+' at '+k.mpg+' mpg (real-world), petrol at '+k.price_p_per_litre+'p/litre ('+k.price_source+', '+new Date(k.price_date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})+', <a href="'+k.price_url+'">source</a>), covering the same miles BLUEY drove. BLUEY figure is actual charging cost.';});
-fetch('data.json').then(r=>r.json()).then(d=>{const s=d.supercharger_sites||[];if(!s.length)return;const m=L.map('scmap');L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(m);
-s.forEach(x=>L.circleMarker([x.lat,x.lon],{radius:6+Math.min(x.visits,5),color:'#f85149',fillOpacity:.8}).addTo(m).bindPopup('<b>'+x.name+'</b><br>'+x.visits+' visit'+(x.visits>1?'s':'')+', '+x.kwh+' kWh'));m.fitBounds(s.map(x=>[x.lat,x.lon]),{padding:[20,20]});});
+fetch('data.json').then(r=>r.json()).then(d=>{
+  const c=d.cards,co=d.costs,k=d.comparison;
+  const g=v=>'£'+Math.round(v).toLocaleString('en-GB');
+  const card=x=>'<div class="card"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>';
+  document.getElementById('upd').textContent='Last updated: '+d.updated_uk;
+  const cards=[
+    [c.odometer_mi.toLocaleString('en-GB')+' mi','Odometer ('+ukd(c.odometer_date)+')'],
+    [c.miles_logged.toLocaleString('en-GB')+' mi','Logged since '+ukd(c.tracking_since)],
+    [c.eff_30d_wh_mi+' Wh/mi','Efficiency, last 30 days'],
+    [c.home_p_per_mi+'p/mi','Home charging cost, last 30 days'],
+    [c.capacity_kwh+' kWh','Battery capacity'],
+    [c.software,'Software version']
+  ];
+  document.getElementById('cards').innerHTML=cards.map(card).join('');
+  Chart.defaults.color='#c9d1d9';Chart.defaults.borderColor='#30363d';Chart.defaults.maintainAspectRatio=false;
+  new Chart(wk,{data:{labels:d.weekly.map(w=>w.week.slice(5)),datasets:[{type:'bar',label:'Miles',data:d.weekly.map(w=>w.miles),backgroundColor:'#4ea1ff',yAxisID:'y'},{type:'line',label:'Wh/mi',data:d.weekly.map(w=>w.wh_per_mi),borderColor:'#f0883e',yAxisID:'y1'}]},options:{scales:{y1:{position:'right',grid:{display:false}}}}});
+  const m=d.monthly_charging,ml=m.map(x=>x.month);
+  new Chart(chk,{type:'bar',data:{labels:ml,datasets:[{label:'Home kWh',data:m.map(x=>x.home_kwh),backgroundColor:'#3fb950'},{label:'Supercharger kWh',data:m.map(x=>x.sc_kwh),backgroundColor:'#f85149'}]},options:{scales:{x:{stacked:true},y:{stacked:true}}}});
+  new Chart(chg,{type:'bar',data:{labels:ml,datasets:[{label:'Home £',data:m.map(x=>x.home_gbp),backgroundColor:'#3fb950'},{label:'Supercharger £',data:m.map(x=>x.sc_gbp),backgroundColor:'#f85149'}]},options:{scales:{x:{stacked:true},y:{stacked:true,ticks:{callback:v=>'£'+v}}}}});
+  if(co){
+    document.getElementById('cc').innerHTML=[[g(co.total_gbp),'Total spent charging (home '+g(co.home_gbp)+', Supercharger '+g(co.sc_gbp)+')'],[co.home_p_per_kwh+'p','Average home price per kWh'],[co.sc_p_per_kwh+'p','Average Supercharger price per kWh'],[co.home_p_per_mi_all+'p / '+co.blended_p_per_mi_all+'p','Per mile since May: home only / all charging'],[co.home_p_per_mi_30d+'p / '+co.blended_p_per_mi_30d+'p','Per mile, last 30 days: home only / all charging']].map(card).join('');
+    new Chart(cum,{type:'line',data:{labels:ml,datasets:[{label:'Cumulative charging £',data:co.cumulative,borderColor:'#3fb950',fill:false}]},options:{scales:{y:{ticks:{callback:v=>'£'+v}}}}});
+  }
+  if(k){
+    document.getElementById('kh').textContent='Saved about '+g(k.saved_all_gbp)+' since May (estimate)';
+    document.getElementById('kc').innerHTML=[[g(k.old_all_gbp)+' vs '+g(k.bluey_all_gbp),'Kuga fuel vs BLUEY charging, since May'],[g(k.old_30d_gbp)+' vs '+g(k.bluey_30d_gbp),'Last 30 days (saved '+g(k.saved_30d_gbp)+')'],[k.old_p_per_mi+'p vs '+co.blended_p_per_mi_all+'p','Cost per mile, Kuga vs BLUEY'],[k.litres_avoided.toLocaleString('en-GB')+' L','Petrol not burned (about '+(k.co2_kg_avoided/1000).toFixed(1)+' t tailpipe CO₂)']].map(card).join('');
+    new Chart(kch,{type:'bar',data:{labels:k.monthly.map(x=>x.month),datasets:[{label:'BLUEY charging £',data:k.monthly.map(x=>x.bluey_gbp),backgroundColor:'#4ea1ff'},{label:'Kuga petrol £ (est.)',data:k.monthly.map(x=>x.old_gbp),backgroundColor:'#f0883e'}]},options:{scales:{y:{ticks:{callback:v=>'£'+v}}}}});
+    document.getElementById('kn').innerHTML='Estimate: '+k.car+' at '+k.mpg+' mpg (real-world), petrol at '+k.price_p_per_litre+'p/litre ('+k.price_source+', '+new Date(k.price_date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})+', <a href="'+k.price_url+'">source</a>), covering the same miles BLUEY drove. BLUEY figure is actual charging cost.';
+  }
+  const s=d.supercharger_sites||[];
+  if(s.length && window.L){
+    const mp=L.map('scmap');
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(mp);
+    s.forEach(x=>L.circleMarker([x.lat,x.lon],{radius:6+Math.min(x.visits,5),color:'#f85149',fillOpacity:.8}).addTo(mp).bindPopup('<b>'+x.name+'</b><br>'+x.visits+' visit'+(x.visits>1?'s':'')+', '+x.kwh+' kWh'));
+    mp.fitBounds(s.map(x=>[x.lat,x.lon]),{padding:[20,20]});
+  }
+  new Chart(bat,{type:'line',data:{labels:d.battery.map(b=>b.date.slice(5)),datasets:[{label:'Capacity kWh',data:d.battery.map(b=>b.capacity_kwh),borderColor:'#4ea1ff',yAxisID:'y'},{label:'Max range mi',data:d.battery.map(b=>b.max_range_mi),borderColor:'#d2a8ff',yAxisID:'y1'}]},options:{scales:{y1:{position:'right',grid:{display:false}}}}});
+  sw.innerHTML='<tr><th>Version</th><th>Installed</th></tr>'+d.software_history.slice().reverse().map(x=>'<tr><td>'+x.version+'</td><td>'+(x.installed?ukd(x.installed):(x.note||'–'))+'</td></tr>').join('');
+  const t=d.tyres[d.tyres.length-1];
+  ty.innerHTML=t?'<p class="muted">Reading from '+ukd(t.date)+'</p><div class="tyre"><div>FL '+t.fl+'</div><div>FR '+t.fr+'</div><div>RL '+t.rl+'</div><div>RR '+t.rr+'</div></div>'+(d.tyres.length>1?'<table><tr><th>Date</th><th>FL</th><th>FR</th><th>RL</th><th>RR</th></tr>'+d.tyres.slice().reverse().map(x=>'<tr><td>'+ukd(x.date)+'</td><td>'+x.fl+'</td><td>'+x.fr+'</td><td>'+x.rl+'</td><td>'+x.rr+'</td></tr>').join('')+'</table>':''):'No reading yet';
+});
