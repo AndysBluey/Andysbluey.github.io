@@ -48,9 +48,6 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
   ty.innerHTML=t?'<p class="muted">Reading from '+ukd(t.date)+'</p><div class="tyre"><div>FL '+t.fl+'</div><div>FR '+t.fr+'</div><div>RL '+t.rl+'</div><div>RR '+t.rr+'</div></div>'+(d.tyres.length>1?'<table><tr><th>Date</th><th>FL</th><th>FR</th><th>RL</th><th>RR</th></tr>'+d.tyres.slice().reverse().map(x=>'<tr><td>'+ukd(x.date)+'</td><td>'+x.fl+'</td><td>'+x.fr+'</td><td>'+x.rl+'</td><td>'+x.rr+'</td></tr>').join('')+'</table>':''):'No reading yet';
 
   {const n=v=>v.toLocaleString('en-GB');
-  const ap=d.autopilot||{};
-  document.getElementById('ap').innerHTML=[[ap.miles!=null?n(ap.miles)+' mi':'Not recorded','Autopilot miles'],[ap.pct!=null?ap.pct+'%':'–','Share of all miles on Autopilot']].map(card).join('');
-  if(ap.miles==null)document.getElementById('apn').textContent='Tessie is not logging Autopilot distance for BLUEY at the moment; these fill in automatically if it starts.';
   const te=d.temp_eff||[];
   if(te.length)new Chart(tmp,{type:'bar',data:{labels:te.map(x=>x.band),datasets:[{label:'Wh/mi',data:te.map(x=>x.wh_mi),backgroundColor:'#4ea1ff'}]},options:{plugins:{tooltip:{callbacks:{afterLabel:c=>n(te[c.dataIndex].miles)+' mi over '+te[c.dataIndex].drives+' drives'}}},scales:{y:{suggestedMin:200}}}});
   const mm=d.monthly_miles||[];
