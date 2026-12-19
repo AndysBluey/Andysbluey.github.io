@@ -26,7 +26,7 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
   }
   if(k){
     document.getElementById('kh').textContent='Saved about '+g(k.saved_all_gbp)+' since May (estimate)';
-    document.getElementById('kc').innerHTML=[[g(k.old_all_gbp)+' vs '+g(k.bluey_all_gbp),'Kuga fuel vs BLUEY charging, since May'],[g(k.old_30d_gbp)+' vs '+g(k.bluey_30d_gbp),'Last 30 days (saved '+g(k.saved_30d_gbp)+')'],[k.old_p_per_mi+'p vs '+co.blended_p_per_mi_all+'p','Cost per mile, Kuga vs BLUEY'],[k.litres_avoided.toLocaleString('en-GB')+' L','Petrol not burned (about '+(k.co2_kg_avoided/1000).toFixed(1)+' t tailpipe CO₂)']].map(card).join('');
+    document.getElementById('kc').innerHTML=[[g(k.old_all_gbp)+' vs '+g(k.bluey_all_gbp),'Kuga fuel vs BLUEY charging, since May'],[g(k.old_30d_gbp)+' vs '+g(k.bluey_30d_gbp),'Last 30 days (saved '+g(k.saved_30d_gbp)+')'],[k.old_p_per_mi+'p vs '+co.blended_p_per_mi_all+'p','Cost per mile, Kuga vs BLUEY']].map(card).join('');
     new Chart(kch,{type:'bar',data:{labels:k.monthly.map(x=>x.month),datasets:[{label:'BLUEY charging £',data:k.monthly.map(x=>x.bluey_gbp),backgroundColor:'#4ea1ff'},{label:'Kuga petrol £ (est.)',data:k.monthly.map(x=>x.old_gbp),backgroundColor:'#94a3b8'}]},options:{scales:{y:{ticks:{callback:v=>'£'+v}}}}});
     document.getElementById('kn').innerHTML='Estimate: '+k.car+' at '+k.mpg+' mpg (real-world), petrol at '+k.price_p_per_litre+'p/litre ('+k.price_source+', '+new Date(k.price_date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})+', <a href="'+k.price_url+'">source</a>), covering the same miles BLUEY drove. BLUEY figure is actual charging cost.';
   }
@@ -44,7 +44,20 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
   const ds=[{label:'Tessie capacity kWh',data:at(d.battery,'capacity_kwh'),borderColor:'#4ea1ff',yAxisID:'y',spanGaps:true},{label:'Max range (mi)',data:at(d.battery,'max_range_mi'),borderColor:'#93c5fd',yAxisID:'y1',spanGaps:true}];
   if(wb)ds.splice(1,0,{label:'Wattly estimate kWh',data:at(wb.history,'capacity_kwh'),borderColor:'#2dd4bf',backgroundColor:'#2dd4bf',pointRadius:5,yAxisID:'y',spanGaps:true});
   new Chart(bat,{type:'line',data:{labels:labs.map(x=>x.slice(5)),datasets:ds},options:{scales:{y1:{position:'right',grid:{display:false}}}}});}
-  sw.innerHTML='<tr><th>Version</th><th>Installed</th></tr>'+d.software_history.slice().reverse().map(x=>'<tr><td>'+x.version+'</td><td>'+(x.installed?ukd(x.installed):(x.note||'–'))+'</td></tr>').join('');
   const t=d.tyres[d.tyres.length-1];
   ty.innerHTML=t?'<p class="muted">Reading from '+ukd(t.date)+'</p><div class="tyre"><div>FL '+t.fl+'</div><div>FR '+t.fr+'</div><div>RL '+t.rl+'</div><div>RR '+t.rr+'</div></div>'+(d.tyres.length>1?'<table><tr><th>Date</th><th>FL</th><th>FR</th><th>RL</th><th>RR</th></tr>'+d.tyres.slice().reverse().map(x=>'<tr><td>'+ukd(x.date)+'</td><td>'+x.fl+'</td><td>'+x.fr+'</td><td>'+x.rl+'</td><td>'+x.rr+'</td></tr>').join('')+'</table>':''):'No reading yet';
+
+  {const n=v=>v.toLocaleString('en-GB');
+  const ap=d.autopilot||{};
+  document.getElementById('ap').innerHTML=[[ap.miles!=null?n(ap.miles)+' mi':'Not recorded','Autopilot miles'],[ap.pct!=null?ap.pct+'%':'–','Share of all miles on Autopilot']].map(card).join('');
+  if(ap.miles==null)document.getElementById('apn').textContent='Tessie is not logging Autopilot distance for BLUEY at the moment; these fill in automatically if it starts.';
+  const te=d.temp_eff||[];
+  if(te.length)new Chart(tmp,{type:'bar',data:{labels:te.map(x=>x.band),datasets:[{label:'Wh/mi',data:te.map(x=>x.wh_mi),backgroundColor:'#4ea1ff'}]},options:{plugins:{tooltip:{callbacks:{afterLabel:c=>n(te[c.dataIndex].miles)+' mi over '+te[c.dataIndex].drives+' drives'}}},scales:{y:{suggestedMin:200}}}});
+  const mm=d.monthly_miles||[];
+  if(mm.length)new Chart(mmi,{type:'bar',data:{labels:mm.map(x=>x.month),datasets:[{label:'Miles driven',data:mm.map(x=>x.miles),backgroundColor:'#4ea1ff'}]}});
+  const cs=d.charge_stats;
+  if(cs)document.getElementById('cst').innerHTML=[[n(cs.total_kwh)+' kWh','Total energy added'],[cs.home_sessions+' / '+cs.sc_sessions,'Charging sessions (home / Supercharger)'],[cs.sc_avg_kwh+' kWh · '+cs.sc_avg_min+' min','Average Supercharger session'],['£'+cs.sc_avg_gbp.toFixed(2),'Average Supercharger session cost']].map(card).join('');
+  if(k)document.getElementById('ks').innerHTML=[[g(k.saved_all_gbp),'Saved vs Kuga petrol since May'],[n(k.litres_avoided)+' L','Petrol not burned (24 mpg, 4.546 L/gal)'],['≈'+n(k.co2_kg_avoided)+' kg','Tailpipe CO₂ avoided (estimate, 2.31 kg/L)']].map(card).join('');
+  const sw=d.software_history||[];
+  document.getElementById('swt').innerHTML=sw.slice().reverse().map(x=>'<li><b>'+x.version+'</b><span>'+(x.installed?ukd(x.installed):'date not recorded')+(x.note?' · '+x.note:'')+'</span></li>').join('');}
 });

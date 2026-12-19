@@ -1,5 +1,5 @@
 {
- "updated_uk": "19 Dec 2026, 16:51 UK time",
+ "updated_uk": "19 Dec 2026, 20:14 UK time",
  "cards": {
   "odometer_mi": 89182,
   "odometer_date": "2026-12-18",
@@ -821,5 +821,101 @@
     "provisional": true
    }
   ]
- }
+ },
+ "temp_eff": [
+  {
+   "band": "0 to 5\u00b0C",
+   "wh_mi": 292,
+   "miles": 350,
+   "drives": 23
+  },
+  {
+   "band": "5 to 10\u00b0C",
+   "wh_mi": 282,
+   "miles": 970,
+   "drives": 75
+  },
+  {
+   "band": "10 to 15\u00b0C",
+   "wh_mi": 261,
+   "miles": 1402,
+   "drives": 109
+  },
+  {
+   "band": "15 to 20\u00b0C",
+   "wh_mi": 251,
+   "miles": 1716,
+   "drives": 122
+  },
+  {
+   "band": "20 to 25\u00b0C",
+   "wh_mi": 268,
+   "miles": 2001,
+   "drives": 107
+  },
+  {
+   "band": "25 to 30\u00b0C",
+   "wh_mi": 292,
+   "miles": 1448,
+   "drives": 59
+  },
+  {
+   "band": "30 to 35\u00b0C",
+   "wh_mi": 293,
+   "miles": 695,
+   "drives": 23
+  },
+  {
+   "band": "35 to 40\u00b0C",
+   "wh_mi": 292,
+   "miles": 400,
+   "drives": 9
+  }
+ ],
+ "autopilot": {
+  "miles": null,
+  "pct": null
+ },
+ "charge_stats": {
+  "total_kwh": 3169,
+  "home_sessions": 165,
+  "sc_sessions": 36,
+  "sc_avg_kwh": 28.1,
+  "sc_avg_min": 22,
+  "sc_avg_gbp": 9.97
+ },
+ "monthly_miles": [
+  {
+   "month": "2026-05",
+   "miles": 879.1
+  },
+  {
+   "month": "2026-06",
+   "miles": 816.2
+  },
+  {
+   "month": "2026-07",
+   "miles": 905.1
+  },
+  {
+   "month": "2026-08",
+   "miles": 3619.6
+  },
+  {
+   "month": "2026-09",
+   "miles": 813.6
+  },
+  {
+   "month": "2026-10",
+   "miles": 962.6
+  },
+  {
+   "month": "2026-11",
+   "miles": 1298.7
+  },
+  {
+   "month": "2026-12",
+   "miles": 428.9
+  }
+ ]
 }
