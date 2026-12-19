@@ -13,7 +13,7 @@ fetch('data.json').then(r=>r.json()).then(d=>{
     [c.software,'Software version']
   ];
   document.getElementById('cards').innerHTML=cards.map(card).join('');
-  Chart.defaults.color='#8a98b3';Chart.defaults.borderColor='rgba(138,152,179,.12)';Chart.defaults.font.family='Inter,system-ui,sans-serif';Object.assign(Chart.defaults.plugins.tooltip,{backgroundColor:'#16213a',borderColor:'#22304d',borderWidth:1,titleColor:'#e5ecf6',bodyColor:'#c8d3e6'});Chart.defaults.maintainAspectRatio=false;
+  Chart.defaults.color='#8a98b3';Chart.defaults.borderColor='rgba(138,152,179,.12)';Chart.defaults.font.family='Inter,system-ui,sans-serif';Object.assign(Chart.defaults.plugins.tooltip,{backgroundColor:'#16213a',borderColor:'#22304d',borderWidth:1,titleColor:'#e5ecf6',bodyColor:'#c8d3e6'});Chart.defaults.maintainAspectRatio=false;Chart.defaults.responsive=true;
   new Chart(wk,{data:{labels:d.weekly.map(w=>w.week.slice(5)),datasets:[{type:'bar',label:'Miles',data:d.weekly.map(w=>w.miles),backgroundColor:'#4ea1ff',yAxisID:'y'},{type:'line',label:'Wh/mi',data:d.weekly.map(w=>w.wh_per_mi),borderColor:'#94a3b8',yAxisID:'y1'}]},options:{scales:{y1:{position:'right',grid:{display:false}}}}});
   const m=d.monthly_charging,ml=m.map(x=>x.month);
   new Chart(chk,{type:'bar',data:{labels:ml,datasets:[{label:'Home kWh',data:m.map(x=>x.home_kwh),backgroundColor:'#2dd4bf'},{label:'Supercharger kWh',data:m.map(x=>x.sc_kwh),backgroundColor:'#d9a441'}]},options:{scales:{x:{stacked:true},y:{stacked:true}}}});
