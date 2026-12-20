@@ -1,5 +1,5 @@
 {
- "updated_uk": "20 Dec 2026, 12:45 UK time",
+ "updated_uk": "20 Dec 2026, 14:44 UK time",
  "cards": {
   "odometer_mi": 89200,
   "odometer_date": "2026-12-19",
@@ -558,68 +558,68 @@
  },
  "comparison": {
   "car": "2015 Ford Kuga Titanium X 1.5 EcoBoost petrol 4x4 auto",
-  "mpg": 24,
+  "mpg": 29,
   "price_p_per_litre": 149.39,
   "price_date": "2026-12-14",
   "price_source": "RAC Fuel Watch UK average unleaded",
   "price_url": "https://media.rac.co.uk/unleaded-petrol-dips-below-150p-per-litre-for-first-time-in-nine-months",
-  "old_p_per_mi": 28.3,
-  "old_all_gbp": 2759,
+  "old_p_per_mi": 23.4,
+  "old_all_gbp": 2283,
   "bluey_all_gbp": 622,
-  "saved_all_gbp": 2137,
-  "old_30d_gbp": 231,
+  "saved_all_gbp": 1661,
+  "old_30d_gbp": 191,
   "bluey_30d_gbp": 28,
-  "saved_30d_gbp": 202,
-  "litres_avoided": 1847,
-  "co2_kg_avoided": 4266,
+  "saved_30d_gbp": 163,
+  "litres_avoided": 1528,
+  "co2_kg_avoided": 3530,
   "monthly": [
    {
     "month": "2026-05",
     "miles": 879.1,
     "bluey_gbp": 51.98,
-    "old_gbp": 248.77
+    "old_gbp": 205.88
    },
    {
     "month": "2026-06",
     "miles": 816.2,
     "bluey_gbp": 36.9,
-    "old_gbp": 230.96
+    "old_gbp": 191.14
    },
    {
     "month": "2026-07",
     "miles": 905.1,
     "bluey_gbp": 38.51,
-    "old_gbp": 256.11
+    "old_gbp": 211.96
    },
    {
     "month": "2026-08",
     "miles": 3619.6,
     "bluey_gbp": 343.73,
-    "old_gbp": 1024.26
+    "old_gbp": 847.66
    },
    {
     "month": "2026-09",
     "miles": 813.6,
     "bluey_gbp": 28.91,
-    "old_gbp": 230.23
+    "old_gbp": 190.54
    },
    {
     "month": "2026-10",
     "miles": 962.6,
     "bluey_gbp": 38.52,
-    "old_gbp": 272.39
+    "old_gbp": 225.43
    },
    {
     "month": "2026-11",
     "miles": 1298.7,
     "bluey_gbp": 66.52,
-    "old_gbp": 367.5
+    "old_gbp": 304.14
    },
    {
     "month": "2026-12",
     "miles": 446.6,
     "bluey_gbp": 16.7,
-    "old_gbp": 126.37
+    "old_gbp": 104.58
    }
   ]
  },
