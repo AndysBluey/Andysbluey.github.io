@@ -1,8 +1,57 @@
 <!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BLUEY – Gallery</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css?v=d46e2ec16b">
-<style>#lb{display:none;position:fixed;inset:0;background:rgba(5,10,20,.94);align-items:center;justify-content:center;flex-direction:column;z-index:9}#lb img{max-width:96vw;max-height:85vh;border-radius:8px}#lb p{color:#e5ecf6}</style></head><body>
+<style>
+#lb{display:none;position:fixed;inset:0;background:rgba(5,10,20,.95);z-index:9;flex-direction:column;align-items:center;justify-content:center;padding:56px 84px 16px;touch-action:pan-y}
+#lb.open{display:flex}
+#lb .stage{flex:1 1 auto;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
+#lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;box-shadow:0 8px 32px rgba(0,0,0,.5);user-select:none;-webkit-user-drag:none}
+#lb .cap{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 8px 4px;text-align:center}
+#lb p{margin:0;color:#e5ecf6;font-size:.95rem}
+#lb .cnt{color:#8a98b3;font-size:.8rem;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+#lb button{position:absolute;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;border:1px solid #22304d;background:rgba(22,33,58,.92);color:#e5ecf6;cursor:pointer;padding:0;transition:background .15s,border-color .15s,color .15s}
+#lb button:hover{background:#1d2c4d;border-color:#4ea1ff;color:#4ea1ff}
+#lb button:focus-visible{outline:2px solid #4ea1ff;outline-offset:2px}
+#lb button svg{width:28px;height:28px}
+#lb .prev{left:14px;top:50%;transform:translateY(-50%)}
+#lb .next{right:14px;top:50%;transform:translateY(-50%)}
+#lb .close{right:14px;top:12px;width:44px;height:44px}
+#lb .close svg{width:22px;height:22px}
+body.lbopen{overflow:hidden}
+@media(max-width:700px){
+#lb{padding:64px 8px 84px}
+#lb button.nav{top:auto;bottom:14px;transform:none;width:56px;height:56px}
+#lb .prev{left:16px}#lb .next{right:16px}
+#lb .cap{padding:10px 76px 0}
+}
+</style></head><body>
 <header class="topbar"><div class="hrow"><div class="brand">BLUEY</div><a class="glink" href="gallery.html" aria-label="Gallery" title="Gallery"><span class="brand">Gallery</span><span class="gicon"><svg viewBox="0 0 64 64" width="1.15em" height="1.15em" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="14" fill="#4ea1ff"/><circle cx="44" cy="20" r="7" fill="#fff"/><path d="M8 54 L24 30 L34 44 L41 35 L56 54 Z" fill="#cfe5ff"/></svg></span></a></div><div class="sub">Photo gallery</div></header><a class="back" href="./">← Back to stats</a>
-<div id="g" class="grid"></div><div id="lb" onclick="this.style.display='none'"><img id="lbi" alt=""><p id="lbc"></p></div>
+<div id="g" class="grid"></div>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+<button class="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<button class="nav prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="stage"><img id="lbi" alt="" draggable="false"></div>
+<button class="nav next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+<div class="cap"><p id="lbc"></p><span class="cnt" id="lbn" aria-live="polite"></span></div>
+</div>
 <script>fetch('gallery/gallery.json?'+Date.now()).then(r=>r.json()).catch(()=>[]).then(p=>{const g=document.getElementById('g');
 if(!p.length){g.outerHTML='<p class="muted">Photos coming soon.</p>';return}
-p.forEach(x=>{const f=document.createElement('figure');f.innerHTML='<img loading="lazy" src="gallery/'+x.thumb+'" alt=""><figcaption></figcaption>';f.querySelector('figcaption').textContent=(x.caption||'')+(x.date?' · '+x.date:'');
-f.onclick=()=>{lbi.src='gallery/'+x.file;lbc.textContent=x.caption||'';lb.style.display='flex'};g.appendChild(f)})});</script><footer><span>BLUEY · photo gallery</span><span>Plates and house numbers blurred; photo metadata removed.</span></footer></body></html>
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc'),lbn=document.getElementById('lbn');
+let cur=0,lastFocus=null;
+const cap=x=>(x.caption||'')+(x.date?' · '+x.date:'');
+function show(i){cur=(i+p.length)%p.length;const x=p[cur];lbi.src='gallery/'+x.file;lbi.alt=x.caption||'';lbc.textContent=cap(x);lbn.textContent=(cur+1)+' / '+p.length;
+[1,-1].forEach(d=>{const n=p[(cur+d+p.length)%p.length];const im=new Image();im.src='gallery/'+n.file})}
+function open(i){lastFocus=document.activeElement;show(i);lb.classList.add('open');document.body.classList.add('lbopen');lb.querySelector('.close').focus({preventScroll:true})}
+function close(){lb.classList.remove('open');document.body.classList.remove('lbopen');if(lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true})}
+const isOpen=()=>lb.classList.contains('open');
+p.forEach((x,i)=>{const f=document.createElement('figure');f.tabIndex=0;f.setAttribute('role','button');f.innerHTML='<img loading="lazy" src="gallery/'+x.thumb+'" alt=""><figcaption></figcaption>';f.querySelector('figcaption').textContent=cap(x);
+f.onclick=()=>open(i);f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(i)}};g.appendChild(f)});
+lb.querySelector('.prev').onclick=e=>{e.stopPropagation();show(cur-1)};
+lb.querySelector('.next').onclick=e=>{e.stopPropagation();show(cur+1)};
+lb.querySelector('.close').onclick=e=>{e.stopPropagation();close()};
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('stage')||e.target.classList.contains('cap'))close()});
+document.addEventListener('keydown',e=>{if(!isOpen())return;if(e.key==='ArrowRight'){e.preventDefault();show(cur+1)}else if(e.key==='ArrowLeft'){e.preventDefault();show(cur-1)}else if(e.key==='Escape'){close()}});
+let tx=null,ty=null,swiped=false;
+lb.addEventListener('touchstart',e=>{if(e.touches.length===1){tx=e.touches[0].clientX;ty=e.touches[0].clientY;swiped=false}},{passive:true});
+lb.addEventListener('touchend',e=>{if(tx===null)return;const t=e.changedTouches[0],dx=t.clientX-tx,dy=t.clientY-ty;tx=null;
+if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.2){swiped=true;if(dx<0)show(cur+1);else show(cur-1)}},{passive:true});
+lb.addEventListener('click',e=>{if(swiped){e.stopPropagation();e.preventDefault();swiped=false}},true);
+});</script><footer><span>BLUEY · photo gallery</span><span>Plates and house numbers blurred; photo metadata removed.</span></footer></body></html>
