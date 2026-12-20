@@ -58,6 +58,6 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
   const sw=d.software_history||[];
   document.getElementById('swt').innerHTML=sw.slice().reverse().map(x=>'<li><b>'+x.version+'</b><span>'+(x.installed?ukd(x.installed):'date not recorded')+(x.note?' · '+x.note:'')+'</span></li>').join('');}
 
-  {const o=d.overnight;if(o){const nd=new Date(o.night+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'});const at=(t,w)=>t&&t!==w?' (reading '+t+')':'';
+  {const o=d.overnight;if(o){const nd=new Date(o.night+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'});const mn=s=>{const[h,m]=s.split(':').map(Number);return h*60+m},at=(t,w)=>{if(!t)return'';let x=Math.abs(mn(t)-mn(w));x=Math.min(x,1440-x);return x>15?' (last reading '+t+')':''};
   document.getElementById('ovn').innerHTML=[[o.pct_2358+'%','Battery at 23:58, night of '+nd+at(o.time_2358,'23:58')],[o.pct_0500+'%','Battery at 05:00, morning after'+at(o.time_0500,'05:00')],[(o.gain>=0?'+':'')+o.gain+' pts','Overnight gain (30-night average +'+o.avg_gain_30+' pts)']].map(card).join('');}}
 });
