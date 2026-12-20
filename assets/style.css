@@ -34,3 +34,5 @@ section,.card,.ch,.cards>*{min-width:0}.ch{overflow:hidden}.ch canvas{display:bl
 @media(max-width:600px){.glink .brand{font-size:1.6rem}}
 
 .tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line)}.tl li{position:relative;padding:6px 0 14px 14px}.tl li:before{content:"";position:absolute;left:-25px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 3px var(--bg)}.tl b{display:block}.tl span{color:var(--mut);font-size:.85rem}
+
+@media(max-width:600px){#ovn.g3>.card:last-child{grid-column:span 2}}
