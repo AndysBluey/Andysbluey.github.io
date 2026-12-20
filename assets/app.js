@@ -57,4 +57,7 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
   if(k)document.getElementById('ks').innerHTML=[[g(k.saved_all_gbp),'Saved vs Kuga petrol since May'],[n(k.litres_avoided)+' L','Petrol not burned (24 mpg, 4.546 L/gal)'],['≈'+n(k.co2_kg_avoided)+' kg','Tailpipe CO₂ avoided (estimate, 2.31 kg/L)']].map(card).join('');
   const sw=d.software_history||[];
   document.getElementById('swt').innerHTML=sw.slice().reverse().map(x=>'<li><b>'+x.version+'</b><span>'+(x.installed?ukd(x.installed):'date not recorded')+(x.note?' · '+x.note:'')+'</span></li>').join('');}
+
+  {const o=d.overnight;if(o){const nd=new Date(o.night+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'});const at=(t,w)=>t&&t!==w?' (reading '+t+')':'';
+  document.getElementById('ovn').innerHTML=[[o.pct_2358+'%','Battery at 23:58, night of '+nd+at(o.time_2358,'23:58')],[o.pct_0500+'%','Battery at 05:00, morning after'+at(o.time_0500,'05:00')],[(o.gain>=0?'+':'')+o.gain+' pts','Overnight gain (30-night average +'+o.avg_gain_30+' pts)']].map(card).join('');}}
 });

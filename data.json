@@ -1,12 +1,12 @@
 {
- "updated_uk": "19 Dec 2026, 23:34 UK time",
+ "updated_uk": "20 Dec 2026, 01:18 UK time",
  "cards": {
   "odometer_mi": 89200,
   "odometer_date": "2026-12-19",
   "tracking_since": "2026-05-04",
   "miles_logged": 9749.5,
   "eff_30d_wh_mi": 294,
-  "miles_30d": 847.4,
+  "miles_30d": 814.9,
   "home_p_per_mi": 3.5,
   "capacity_kwh": 66.36,
   "software": "2026.44.25",
@@ -526,6 +526,13 @@
    "fr": 42.4,
    "rl": 42.8,
    "rr": 42.8
+  },
+  {
+   "date": "2026-12-20",
+   "fl": 43.5,
+   "fr": 42.4,
+   "rl": 42.8,
+   "rr": 42.8
   }
  ],
  "costs": {
@@ -560,9 +567,9 @@
   "old_all_gbp": 2759,
   "bluey_all_gbp": 622,
   "saved_all_gbp": 2137,
-  "old_30d_gbp": 240,
-  "bluey_30d_gbp": 30,
-  "saved_30d_gbp": 210,
+  "old_30d_gbp": 231,
+  "bluey_30d_gbp": 28,
+  "saved_30d_gbp": 202,
   "litres_avoided": 1847,
   "co2_kg_avoided": 4266,
   "monthly": [
@@ -918,5 +925,15 @@
    "month": "2026-12",
    "miles": 446.6
   }
- ]
+ ],
+ "overnight": {
+  "night": "2026-12-18",
+  "pct_2358": 40,
+  "time_2358": "00:00",
+  "pct_0500": 80,
+  "time_0500": "04:10",
+  "gain": 40,
+  "avg_gain_30": 20,
+  "nights": 13
+ }
 }
