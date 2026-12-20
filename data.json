@@ -1,17 +1,17 @@
 {
- "updated_uk": "20 Dec 2026, 14:44 UK time",
+ "updated_uk": "20 Dec 2026, 23:27 UK time",
  "cards": {
-  "odometer_mi": 89200,
-  "odometer_date": "2026-12-19",
+  "odometer_mi": 89205,
+  "odometer_date": "2026-12-20",
   "tracking_since": "2026-05-04",
-  "miles_logged": 9749.5,
-  "eff_30d_wh_mi": 294,
-  "miles_30d": 814.9,
+  "miles_logged": 9754.4,
+  "eff_30d_wh_mi": 295,
+  "miles_30d": 819.8,
   "home_p_per_mi": 3.5,
   "capacity_kwh": 66.36,
   "software": "2026.44.25",
   "max_range_mi": 301,
-  "max_range_date": "2026-12-19"
+  "max_range_date": "2026-12-20"
  },
  "weekly": [
   {
@@ -176,8 +176,8 @@
   },
   {
    "week": "2026-12-14",
-   "miles": 184.9,
-   "wh_per_mi": 289
+   "miles": 189.8,
+   "wh_per_mi": 291
   }
  ],
  "monthly_charging": [
@@ -493,6 +493,11 @@
    "date": "2026-12-19",
    "capacity_kwh": 66.36,
    "max_range_mi": 301.14
+  },
+  {
+   "date": "2026-12-20",
+   "capacity_kwh": 66.36,
+   "max_range_mi": 301.14
   }
  ],
  "software_history": [
@@ -564,14 +569,14 @@
   "price_source": "RAC Fuel Watch UK average unleaded",
   "price_url": "https://media.rac.co.uk/unleaded-petrol-dips-below-150p-per-litre-for-first-time-in-nine-months",
   "old_p_per_mi": 23.4,
-  "old_all_gbp": 2283,
+  "old_all_gbp": 2284,
   "bluey_all_gbp": 622,
-  "saved_all_gbp": 1661,
-  "old_30d_gbp": 191,
+  "saved_all_gbp": 1663,
+  "old_30d_gbp": 192,
   "bluey_30d_gbp": 28,
-  "saved_30d_gbp": 163,
-  "litres_avoided": 1528,
-  "co2_kg_avoided": 3530,
+  "saved_30d_gbp": 164,
+  "litres_avoided": 1529,
+  "co2_kg_avoided": 3532,
   "monthly": [
    {
     "month": "2026-05",
@@ -617,9 +622,9 @@
    },
    {
     "month": "2026-12",
-    "miles": 446.6,
+    "miles": 451.4,
     "bluey_gbp": 16.7,
-    "old_gbp": 104.58
+    "old_gbp": 105.72
    }
   ]
  },
@@ -816,8 +821,8 @@
  ],
  "wattly_battery": {
   "latest": {
-   "date": "2026-12-19",
-   "capacity_kwh": 68.92,
+   "date": "2026-12-20",
+   "capacity_kwh": 68.96,
    "baseline_capacity_kwh": 80.93,
    "health_percent": 85.2,
    "degradation_percent": 14.8,
@@ -827,6 +832,14 @@
    {
     "date": "2026-12-19",
     "capacity_kwh": 68.92,
+    "baseline_capacity_kwh": 80.93,
+    "health_percent": 85.2,
+    "degradation_percent": 14.8,
+    "provisional": true
+   },
+   {
+    "date": "2026-12-20",
+    "capacity_kwh": 68.96,
     "baseline_capacity_kwh": 80.93,
     "health_percent": 85.2,
     "degradation_percent": 14.8,
@@ -923,7 +936,7 @@
   },
   {
    "month": "2026-12",
-   "miles": 446.6
+   "miles": 451.4
   }
  ],
  "overnight": {
