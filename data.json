@@ -1,17 +1,17 @@
 {
- "updated_uk": "21 Dec 2026, 08:06 UK time",
+ "updated_uk": "21 Dec 2026, 23:28 UK time",
  "cards": {
-  "odometer_mi": 89216,
+  "odometer_mi": 89228,
   "odometer_date": "2026-12-21",
   "tracking_since": "2026-05-04",
-  "miles_logged": 9766.0,
+  "miles_logged": 9777.5,
   "eff_30d_wh_mi": 294,
-  "miles_30d": 828.1,
+  "miles_30d": 839.7,
   "home_p_per_mi": 3.4,
   "capacity_kwh": 66.32,
   "software": "2026.44.25",
   "max_range_mi": 301,
-  "max_range_date": "2026-12-20"
+  "max_range_date": "2026-12-21"
  },
  "weekly": [
   {
@@ -181,8 +181,8 @@
   },
   {
    "week": "2026-12-21",
-   "miles": 11.6,
-   "wh_per_mi": 266
+   "miles": 23.1,
+   "wh_per_mi": 279
   }
  ],
  "monthly_charging": [
@@ -586,14 +586,14 @@
   "price_source": "RAC Fuel Watch UK average unleaded",
   "price_url": "https://media.rac.co.uk/unleaded-petrol-dips-below-150p-per-litre-for-first-time-in-nine-months",
   "old_p_per_mi": 23.4,
-  "old_all_gbp": 2287,
+  "old_all_gbp": 2290,
   "bluey_all_gbp": 623,
-  "saved_all_gbp": 1664,
-  "old_30d_gbp": 194,
+  "saved_all_gbp": 1667,
+  "old_30d_gbp": 197,
   "bluey_30d_gbp": 28,
-  "saved_30d_gbp": 166,
-  "litres_avoided": 1531,
-  "co2_kg_avoided": 3536,
+  "saved_30d_gbp": 168,
+  "litres_avoided": 1533,
+  "co2_kg_avoided": 3541,
   "monthly": [
    {
     "month": "2026-05",
@@ -639,9 +639,9 @@
    },
    {
     "month": "2026-12",
-    "miles": 463.0,
+    "miles": 474.5,
     "bluey_gbp": 17.62,
-    "old_gbp": 108.43
+    "old_gbp": 111.13
    }
   ]
  },
@@ -838,8 +838,8 @@
  ],
  "wattly_battery": {
   "latest": {
-   "date": "2026-12-20",
-   "capacity_kwh": 68.96,
+   "date": "2026-12-21",
+   "capacity_kwh": 68.92,
    "baseline_capacity_kwh": 80.93,
    "health_percent": 85.2,
    "degradation_percent": 14.8,
@@ -861,6 +861,14 @@
     "health_percent": 85.2,
     "degradation_percent": 14.8,
     "provisional": true
+   },
+   {
+    "date": "2026-12-21",
+    "capacity_kwh": 68.92,
+    "baseline_capacity_kwh": 80.93,
+    "health_percent": 85.2,
+    "degradation_percent": 14.8,
+    "provisional": true
    }
   ]
  },
@@ -874,8 +882,8 @@
   {
    "band": "5 to 10\u00b0C",
    "wh_mi": 282,
-   "miles": 1000,
-   "drives": 79
+   "miles": 1011,
+   "drives": 80
   },
   {
    "band": "10 to 15\u00b0C",
@@ -953,7 +961,7 @@
   },
   {
    "month": "2026-12",
-   "miles": 463.0
+   "miles": 474.5
   }
  ],
  "overnight": {
