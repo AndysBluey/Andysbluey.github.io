@@ -1,13 +1,13 @@
 {
- "updated_uk": "21 Dec 2026, 23:28 UK time",
+ "updated_uk": "22 Dec 2026, 05:55 UK time",
  "cards": {
-  "odometer_mi": 89228,
-  "odometer_date": "2026-12-21",
+  "odometer_mi": 89238,
+  "odometer_date": "2026-12-22",
   "tracking_since": "2026-05-04",
-  "miles_logged": 9777.5,
-  "eff_30d_wh_mi": 294,
-  "miles_30d": 839.7,
-  "home_p_per_mi": 3.4,
+  "miles_logged": 9787.3,
+  "eff_30d_wh_mi": 304,
+  "miles_30d": 659.7,
+  "home_p_per_mi": 4.1,
   "capacity_kwh": 66.32,
   "software": "2026.44.25",
   "max_range_mi": 301,
@@ -181,8 +181,8 @@
   },
   {
    "week": "2026-12-21",
-   "miles": 23.1,
-   "wh_per_mi": 279
+   "miles": 32.9,
+   "wh_per_mi": 280
   }
  ],
  "monthly_charging": [
@@ -555,6 +555,13 @@
    "fr": 42.4,
    "rl": 43.1,
    "rr": 42.8
+  },
+  {
+   "date": "2026-12-22",
+   "fl": 43.5,
+   "fr": 42.1,
+   "rl": 43.1,
+   "rr": 43.1
   }
  ],
  "costs": {
@@ -565,8 +572,8 @@
   "sc_p_per_kwh": 35.5,
   "home_p_per_mi_all": 2.7,
   "blended_p_per_mi_all": 6.4,
-  "home_p_per_mi_30d": 3.4,
-  "blended_p_per_mi_30d": 3.4,
+  "home_p_per_mi_30d": 4.1,
+  "blended_p_per_mi_30d": 4.1,
   "cumulative": [
    51.98,
    88.88,
@@ -586,14 +593,14 @@
   "price_source": "RAC Fuel Watch UK average unleaded",
   "price_url": "https://media.rac.co.uk/unleaded-petrol-dips-below-150p-per-litre-for-first-time-in-nine-months",
   "old_p_per_mi": 23.4,
-  "old_all_gbp": 2290,
+  "old_all_gbp": 2292,
   "bluey_all_gbp": 623,
-  "saved_all_gbp": 1667,
-  "old_30d_gbp": 197,
-  "bluey_30d_gbp": 28,
-  "saved_30d_gbp": 168,
-  "litres_avoided": 1533,
-  "co2_kg_avoided": 3541,
+  "saved_all_gbp": 1669,
+  "old_30d_gbp": 154,
+  "bluey_30d_gbp": 27,
+  "saved_30d_gbp": 128,
+  "litres_avoided": 1534,
+  "co2_kg_avoided": 3544,
   "monthly": [
    {
     "month": "2026-05",
@@ -639,9 +646,9 @@
    },
    {
     "month": "2026-12",
-    "miles": 474.5,
+    "miles": 484.4,
     "bluey_gbp": 17.62,
-    "old_gbp": 111.13
+    "old_gbp": 113.43
    }
   ]
  },
@@ -875,9 +882,9 @@
  "temp_eff": [
   {
    "band": "0 to 5\u00b0C",
-   "wh_mi": 292,
-   "miles": 350,
-   "drives": 23
+   "wh_mi": 291,
+   "miles": 359,
+   "drives": 24
   },
   {
    "band": "5 to 10\u00b0C",
@@ -961,7 +968,7 @@
   },
   {
    "month": "2026-12",
-   "miles": 474.5
+   "miles": 484.4
   }
  ],
  "overnight": {
