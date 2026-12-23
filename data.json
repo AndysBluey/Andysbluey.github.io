@@ -1,17 +1,17 @@
 {
- "updated_uk": "23 Dec 2026, 05:47 UK time",
+ "updated_uk": "23 Dec 2026, 23:26 UK time",
  "cards": {
-  "odometer_mi": 89249,
+  "odometer_mi": 89271,
   "odometer_date": "2026-12-23",
   "tracking_since": "2026-05-04",
-  "miles_logged": 9798.9,
-  "eff_30d_wh_mi": 304,
-  "miles_30d": 638.9,
-  "home_p_per_mi": 3.8,
-  "capacity_kwh": 66.32,
+  "miles_logged": 9820.8,
+  "eff_30d_wh_mi": 305,
+  "miles_30d": 660.8,
+  "home_p_per_mi": 3.7,
+  "capacity_kwh": 66.38,
   "software": "2026.44.25",
   "max_range_mi": 301,
-  "max_range_date": "2026-12-22"
+  "max_range_date": "2026-12-23"
  },
  "weekly": [
   {
@@ -181,8 +181,8 @@
   },
   {
    "week": "2026-12-21",
-   "miles": 44.5,
-   "wh_per_mi": 289
+   "miles": 66.4,
+   "wh_per_mi": 297
   }
  ],
  "monthly_charging": [
@@ -513,6 +513,11 @@
    "date": "2026-12-22",
    "capacity_kwh": 66.32,
    "max_range_mi": 301.02
+  },
+  {
+   "date": "2026-12-23",
+   "capacity_kwh": 66.38,
+   "max_range_mi": 301.36
   }
  ],
  "software_history": [
@@ -584,8 +589,8 @@
   "sc_p_per_kwh": 35.5,
   "home_p_per_mi_all": 2.7,
   "blended_p_per_mi_all": 6.4,
-  "home_p_per_mi_30d": 3.8,
-  "blended_p_per_mi_30d": 3.8,
+  "home_p_per_mi_30d": 3.7,
+  "blended_p_per_mi_30d": 3.7,
   "cumulative": [
    51.98,
    88.88,
@@ -605,14 +610,14 @@
   "price_source": "RAC Fuel Watch UK average unleaded",
   "price_url": "https://media.rac.co.uk/unleaded-petrol-dips-below-150p-per-litre-for-first-time-in-nine-months",
   "old_p_per_mi": 23.4,
-  "old_all_gbp": 2295,
+  "old_all_gbp": 2300,
   "bluey_all_gbp": 624,
-  "saved_all_gbp": 1671,
-  "old_30d_gbp": 150,
+  "saved_all_gbp": 1676,
+  "old_30d_gbp": 155,
   "bluey_30d_gbp": 24,
-  "saved_30d_gbp": 125,
-  "litres_avoided": 1536,
-  "co2_kg_avoided": 3548,
+  "saved_30d_gbp": 131,
+  "litres_avoided": 1540,
+  "co2_kg_avoided": 3556,
   "monthly": [
    {
     "month": "2026-05",
@@ -658,9 +663,9 @@
    },
    {
     "month": "2026-12",
-    "miles": 495.9,
+    "miles": 517.8,
     "bluey_gbp": 19.18,
-    "old_gbp": 116.13
+    "old_gbp": 121.26
    }
   ]
  },
@@ -857,8 +862,8 @@
  ],
  "wattly_battery": {
   "latest": {
-   "date": "2026-12-22",
-   "capacity_kwh": 68.93,
+   "date": "2026-12-23",
+   "capacity_kwh": 68.98,
    "baseline_capacity_kwh": 80.93,
    "health_percent": 85.2,
    "degradation_percent": 14.8,
@@ -896,6 +901,14 @@
     "health_percent": 85.2,
     "degradation_percent": 14.8,
     "provisional": true
+   },
+   {
+    "date": "2026-12-23",
+    "capacity_kwh": 68.98,
+    "baseline_capacity_kwh": 80.93,
+    "health_percent": 85.2,
+    "degradation_percent": 14.8,
+    "provisional": true
    }
   ]
  },
@@ -909,14 +922,14 @@
   {
    "band": "5 to 10\u00b0C",
    "wh_mi": 282,
-   "miles": 1022,
-   "drives": 81
+   "miles": 1032,
+   "drives": 82
   },
   {
    "band": "10 to 15\u00b0C",
    "wh_mi": 261,
-   "miles": 1402,
-   "drives": 109
+   "miles": 1412,
+   "drives": 110
   },
   {
    "band": "15 to 20\u00b0C",
@@ -988,7 +1001,7 @@
   },
   {
    "month": "2026-12",
-   "miles": 495.9
+   "miles": 517.8
   }
  ],
  "overnight": {
