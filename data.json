@@ -1,13 +1,13 @@
 {
- "updated_uk": "22 Dec 2026, 23:33 UK time",
+ "updated_uk": "23 Dec 2026, 05:47 UK time",
  "cards": {
   "odometer_mi": 89249,
-  "odometer_date": "2026-12-22",
+  "odometer_date": "2026-12-23",
   "tracking_since": "2026-05-04",
   "miles_logged": 9798.9,
   "eff_30d_wh_mi": 304,
-  "miles_30d": 671.2,
-  "home_p_per_mi": 4.0,
+  "miles_30d": 638.9,
+  "home_p_per_mi": 3.8,
   "capacity_kwh": 66.32,
   "software": "2026.44.25",
   "max_range_mi": 301,
@@ -237,8 +237,8 @@
   },
   {
    "month": "2026-12",
-   "home_kwh": 193.08,
-   "home_gbp": 17.62,
+   "home_kwh": 210.03,
+   "home_gbp": 19.18,
    "sc_kwh": 0,
    "sc_gbp": 0
   }
@@ -567,18 +567,25 @@
    "fr": 42.1,
    "rl": 43.1,
    "rr": 43.1
+  },
+  {
+   "date": "2026-12-23",
+   "fl": 43.1,
+   "fr": 42.1,
+   "rl": 42.4,
+   "rr": 42.4
   }
  ],
  "costs": {
-  "total_gbp": 622.69,
-  "home_gbp": 263.6,
+  "total_gbp": 624.25,
+  "home_gbp": 265.16,
   "sc_gbp": 359.09,
   "home_p_per_kwh": 12.0,
   "sc_p_per_kwh": 35.5,
   "home_p_per_mi_all": 2.7,
   "blended_p_per_mi_all": 6.4,
-  "home_p_per_mi_30d": 4.0,
-  "blended_p_per_mi_30d": 4.0,
+  "home_p_per_mi_30d": 3.8,
+  "blended_p_per_mi_30d": 3.8,
   "cumulative": [
    51.98,
    88.88,
@@ -587,7 +594,7 @@
    500.03,
    538.55,
    605.07,
-   622.69
+   624.25
   ]
  },
  "comparison": {
@@ -599,11 +606,11 @@
   "price_url": "https://media.rac.co.uk/unleaded-petrol-dips-below-150p-per-litre-for-first-time-in-nine-months",
   "old_p_per_mi": 23.4,
   "old_all_gbp": 2295,
-  "bluey_all_gbp": 623,
-  "saved_all_gbp": 1672,
-  "old_30d_gbp": 157,
-  "bluey_30d_gbp": 27,
-  "saved_30d_gbp": 130,
+  "bluey_all_gbp": 624,
+  "saved_all_gbp": 1671,
+  "old_30d_gbp": 150,
+  "bluey_30d_gbp": 24,
+  "saved_30d_gbp": 125,
   "litres_avoided": 1536,
   "co2_kg_avoided": 3548,
   "monthly": [
@@ -652,7 +659,7 @@
    {
     "month": "2026-12",
     "miles": 495.9,
-    "bluey_gbp": 17.62,
+    "bluey_gbp": 19.18,
     "old_gbp": 116.13
    }
   ]
@@ -943,8 +950,8 @@
   }
  ],
  "charge_stats": {
-  "total_kwh": 3206,
-  "home_sessions": 168,
+  "total_kwh": 3223,
+  "home_sessions": 169,
   "sc_sessions": 36,
   "sc_avg_kwh": 28.1,
   "sc_avg_min": 22,
@@ -985,22 +992,22 @@
   }
  ],
  "overnight": {
-  "night": "2026-12-20",
-  "pct_2358": 65,
-  "time_2358": "00:05",
-  "pct_0500": 80,
+  "night": "2026-12-22",
+  "pct_2358": 54,
+  "time_2358": "22:30",
+  "pct_0500": 79,
   "time_0500": "05:00",
-  "gain": 15,
-  "avg_gain_30": 23,
-  "nights": 8
+  "gain": 25,
+  "avg_gain_30": 24,
+  "nights": 9
  },
  "last_charge": {
-  "date": "2026-12-21",
+  "date": "2026-12-23",
   "type": "Home",
-  "start_pct": 65,
+  "start_pct": 54,
   "end_pct": 80,
-  "kwh": 10.12,
-  "cost_gbp": 0.92,
-  "p_per_kwh": 9.1
+  "kwh": 16.95,
+  "cost_gbp": 1.56,
+  "p_per_kwh": 9.2
  }
 }
