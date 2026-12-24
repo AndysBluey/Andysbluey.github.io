@@ -1,13 +1,13 @@
 {
- "updated_uk": "23 Dec 2026, 23:26 UK time",
+ "updated_uk": "24 Dec 2026, 05:52 UK time",
  "cards": {
   "odometer_mi": 89271,
   "odometer_date": "2026-12-23",
   "tracking_since": "2026-05-04",
   "miles_logged": 9820.8,
-  "eff_30d_wh_mi": 305,
-  "miles_30d": 660.8,
-  "home_p_per_mi": 3.7,
+  "eff_30d_wh_mi": 303,
+  "miles_30d": 655.0,
+  "home_p_per_mi": 3.5,
   "capacity_kwh": 66.38,
   "software": "2026.44.25",
   "max_range_mi": 301,
@@ -579,6 +579,13 @@
    "fr": 42.1,
    "rl": 42.4,
    "rr": 42.4
+  },
+  {
+   "date": "2026-12-24",
+   "fl": 43.1,
+   "fr": 42.1,
+   "rl": 42.4,
+   "rr": 42.4
   }
  ],
  "costs": {
@@ -589,8 +596,8 @@
   "sc_p_per_kwh": 35.5,
   "home_p_per_mi_all": 2.7,
   "blended_p_per_mi_all": 6.4,
-  "home_p_per_mi_30d": 3.7,
-  "blended_p_per_mi_30d": 3.7,
+  "home_p_per_mi_30d": 3.5,
+  "blended_p_per_mi_30d": 3.5,
   "cumulative": [
    51.98,
    88.88,
@@ -613,8 +620,8 @@
   "old_all_gbp": 2300,
   "bluey_all_gbp": 624,
   "saved_all_gbp": 1676,
-  "old_30d_gbp": 155,
-  "bluey_30d_gbp": 24,
+  "old_30d_gbp": 153,
+  "bluey_30d_gbp": 23,
   "saved_30d_gbp": 131,
   "litres_avoided": 1540,
   "co2_kg_avoided": 3556,
