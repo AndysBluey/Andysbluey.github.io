@@ -1,17 +1,17 @@
 {
- "updated_uk": "25 Dec 2026, 05:52 UK time",
+ "updated_uk": "25 Dec 2026, 23:26 UK time",
  "cards": {
-  "odometer_mi": 89271,
-  "odometer_date": "2026-12-23",
+  "odometer_mi": 89272,
+  "odometer_date": "2026-12-25",
   "tracking_since": "2026-05-04",
-  "miles_logged": 9820.8,
+  "miles_logged": 9821.3,
   "eff_30d_wh_mi": 303,
-  "miles_30d": 623.1,
+  "miles_30d": 623.6,
   "home_p_per_mi": 3.7,
   "capacity_kwh": 66.38,
   "software": "2026.44.25",
   "max_range_mi": 301,
-  "max_range_date": "2026-12-24"
+  "max_range_date": "2026-12-25"
  },
  "weekly": [
   {
@@ -181,8 +181,8 @@
   },
   {
    "week": "2026-12-21",
-   "miles": 66.4,
-   "wh_per_mi": 297
+   "miles": 66.8,
+   "wh_per_mi": 300
   }
  ],
  "monthly_charging": [
@@ -523,6 +523,11 @@
    "date": "2026-12-24",
    "capacity_kwh": 66.38,
    "max_range_mi": 301.36
+  },
+  {
+   "date": "2026-12-25",
+   "capacity_kwh": 66.38,
+   "max_range_mi": 301.36
   }
  ],
  "software_history": [
@@ -682,9 +687,9 @@
    },
    {
     "month": "2026-12",
-    "miles": 517.8,
+    "miles": 518.2,
     "bluey_gbp": 19.18,
-    "old_gbp": 121.26
+    "old_gbp": 121.37
    }
   ]
  },
@@ -881,8 +886,8 @@
  ],
  "wattly_battery": {
   "latest": {
-   "date": "2026-12-24",
-   "capacity_kwh": 68.99,
+   "date": "2026-12-25",
+   "capacity_kwh": 68.98,
    "baseline_capacity_kwh": 80.93,
    "health_percent": 85.2,
    "degradation_percent": 14.8,
@@ -932,6 +937,14 @@
    {
     "date": "2026-12-24",
     "capacity_kwh": 68.99,
+    "baseline_capacity_kwh": 80.93,
+    "health_percent": 85.2,
+    "degradation_percent": 14.8,
+    "provisional": true
+   },
+   {
+    "date": "2026-12-25",
+    "capacity_kwh": 68.98,
     "baseline_capacity_kwh": 80.93,
     "health_percent": 85.2,
     "degradation_percent": 14.8,
@@ -1028,7 +1041,7 @@
   },
   {
    "month": "2026-12",
-   "miles": 517.8
+   "miles": 518.2
   }
  ],
  "overnight": {
