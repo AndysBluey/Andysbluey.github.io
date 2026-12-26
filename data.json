@@ -1,13 +1,13 @@
 {
- "updated_uk": "25 Dec 2026, 23:26 UK time",
+ "updated_uk": "26 Dec 2026, 05:51 UK time",
  "cards": {
   "odometer_mi": 89272,
-  "odometer_date": "2026-12-25",
+  "odometer_date": "2026-12-26",
   "tracking_since": "2026-05-04",
   "miles_logged": 9821.3,
-  "eff_30d_wh_mi": 303,
-  "miles_30d": 623.6,
-  "home_p_per_mi": 3.7,
+  "eff_30d_wh_mi": 302,
+  "miles_30d": 618.9,
+  "home_p_per_mi": 3.6,
   "capacity_kwh": 66.38,
   "software": "2026.44.25",
   "max_range_mi": 301,
@@ -237,8 +237,8 @@
   },
   {
    "month": "2026-12",
-   "home_kwh": 210.03,
-   "home_gbp": 19.18,
+   "home_kwh": 220.67,
+   "home_gbp": 20.15,
    "sc_kwh": 0,
    "sc_gbp": 0
   }
@@ -603,18 +603,25 @@
    "fr": 42.1,
    "rl": 42.4,
    "rr": 42.4
+  },
+  {
+   "date": "2026-12-26",
+   "fl": 42.8,
+   "fr": 42.1,
+   "rl": 42.1,
+   "rr": 42.1
   }
  ],
  "costs": {
-  "total_gbp": 624.25,
-  "home_gbp": 265.16,
+  "total_gbp": 625.22,
+  "home_gbp": 266.13,
   "sc_gbp": 359.09,
   "home_p_per_kwh": 12.0,
   "sc_p_per_kwh": 35.5,
   "home_p_per_mi_all": 2.7,
   "blended_p_per_mi_all": 6.4,
-  "home_p_per_mi_30d": 3.7,
-  "blended_p_per_mi_30d": 3.7,
+  "home_p_per_mi_30d": 3.6,
+  "blended_p_per_mi_30d": 3.6,
   "cumulative": [
    51.98,
    88.88,
@@ -623,7 +630,7 @@
    500.03,
    538.55,
    605.07,
-   624.25
+   625.22
   ]
  },
  "comparison": {
@@ -635,10 +642,10 @@
   "price_url": "https://media.rac.co.uk/unleaded-petrol-dips-below-150p-per-litre-for-first-time-in-nine-months",
   "old_p_per_mi": 23.4,
   "old_all_gbp": 2300,
-  "bluey_all_gbp": 624,
-  "saved_all_gbp": 1676,
-  "old_30d_gbp": 146,
-  "bluey_30d_gbp": 23,
+  "bluey_all_gbp": 625,
+  "saved_all_gbp": 1675,
+  "old_30d_gbp": 145,
+  "bluey_30d_gbp": 22,
   "saved_30d_gbp": 123,
   "litres_avoided": 1540,
   "co2_kg_avoided": 3556,
@@ -688,7 +695,7 @@
    {
     "month": "2026-12",
     "miles": 518.2,
-    "bluey_gbp": 19.18,
+    "bluey_gbp": 20.15,
     "old_gbp": 121.37
    }
   ]
@@ -1003,8 +1010,8 @@
   }
  ],
  "charge_stats": {
-  "total_kwh": 3223,
-  "home_sessions": 169,
+  "total_kwh": 3234,
+  "home_sessions": 170,
   "sc_sessions": 36,
   "sc_avg_kwh": 28.1,
   "sc_avg_min": 22,
@@ -1055,12 +1062,12 @@
   "nights": 9
  },
  "last_charge": {
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "type": "Home",
-  "start_pct": 54,
+  "start_pct": 64,
   "end_pct": 80,
-  "kwh": 16.95,
-  "cost_gbp": 1.56,
-  "p_per_kwh": 9.2
+  "kwh": 10.64,
+  "cost_gbp": 0.97,
+  "p_per_kwh": 9.1
  }
 }
