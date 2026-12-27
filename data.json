@@ -1,17 +1,17 @@
 {
- "updated_uk": "27 Dec 2026, 05:55 UK time",
+ "updated_uk": "27 Dec 2026, 23:27 UK time",
  "cards": {
-  "odometer_mi": 89272,
-  "odometer_date": "2026-12-26",
+  "odometer_mi": 89274,
+  "odometer_date": "2026-12-27",
   "tracking_since": "2026-05-04",
-  "miles_logged": 9821.3,
+  "miles_logged": 9823.2,
   "eff_30d_wh_mi": 302,
-  "miles_30d": 590.3,
+  "miles_30d": 592.3,
   "home_p_per_mi": 3.7,
   "capacity_kwh": 66.38,
   "software": "2026.44.25",
   "max_range_mi": 301,
-  "max_range_date": "2026-12-26"
+  "max_range_date": "2026-12-27"
  },
  "weekly": [
   {
@@ -181,8 +181,8 @@
   },
   {
    "week": "2026-12-21",
-   "miles": 66.8,
-   "wh_per_mi": 300
+   "miles": 68.8,
+   "wh_per_mi": 302
   }
  ],
  "monthly_charging": [
@@ -533,6 +533,11 @@
    "date": "2026-12-26",
    "capacity_kwh": 66.38,
    "max_range_mi": 301.25
+  },
+  {
+   "date": "2026-12-27",
+   "capacity_kwh": 66.38,
+   "max_range_mi": 301.25
   }
  ],
  "software_history": [
@@ -656,11 +661,11 @@
   "old_all_gbp": 2300,
   "bluey_all_gbp": 625,
   "saved_all_gbp": 1675,
-  "old_30d_gbp": 138,
+  "old_30d_gbp": 139,
   "bluey_30d_gbp": 22,
-  "saved_30d_gbp": 116,
+  "saved_30d_gbp": 117,
   "litres_avoided": 1540,
-  "co2_kg_avoided": 3556,
+  "co2_kg_avoided": 3557,
   "monthly": [
    {
     "month": "2026-05",
@@ -706,9 +711,9 @@
    },
    {
     "month": "2026-12",
-    "miles": 518.2,
+    "miles": 520.2,
     "bluey_gbp": 20.15,
-    "old_gbp": 121.37
+    "old_gbp": 121.83
    }
   ]
  },
@@ -905,8 +910,8 @@
  ],
  "wattly_battery": {
   "latest": {
-   "date": "2026-12-26",
-   "capacity_kwh": 68.91,
+   "date": "2026-12-27",
+   "capacity_kwh": 68.88,
    "baseline_capacity_kwh": 80.93,
    "health_percent": 85.1,
    "degradation_percent": 14.9,
@@ -972,6 +977,14 @@
    {
     "date": "2026-12-26",
     "capacity_kwh": 68.91,
+    "baseline_capacity_kwh": 80.93,
+    "health_percent": 85.1,
+    "degradation_percent": 14.9,
+    "provisional": true
+   },
+   {
+    "date": "2026-12-27",
+    "capacity_kwh": 68.88,
     "baseline_capacity_kwh": 80.93,
     "health_percent": 85.1,
     "degradation_percent": 14.9,
@@ -1068,7 +1081,7 @@
   },
   {
    "month": "2026-12",
-   "miles": 518.2
+   "miles": 520.2
   }
  ],
  "overnight": {
